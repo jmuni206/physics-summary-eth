@@ -1,0 +1,2968 @@
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+% LaTeX4EI Template for Cheat Sheets                                Version 1.1
+%
+% Authors: Emanuel Regnath, Martin Zellner
+% Contact: info@latex4ei.de
+% Encode: UTF-8, tabwidth = 4, newline = LF
+% % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % % %
+
+
+% ======================================================================
+% Document Settings
+% ======================================================================
+
+% possible options: color/nocolor, english/german, threecolumn
+% defaults: color, english
+\documentclass[english]{latex4ei/latex4ei_sheet}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usepackage{booktabs}
+
+\everymath{\displaystyle}
+
+\definecolor{lightblue}{RGB}{220, 235, 245}
+\definecolor{headerblue}{RGB}{70, 130, 180}
+\definecolor{lightgreen}{RGB}{220, 245, 220}
+
+\tcbset{
+    formulabox/.style={
+        colback=lightblue,
+        colframe=blue!40!black,
+        boxrule=0.4pt,
+        arc=4pt,
+        left=9.6pt, right=9.6pt,
+        top=5.6pt, bottom=5.6pt,
+    },
+    greenbox/.style={
+        colback=lightgreen,
+        colframe=green!40!black,
+        boxrule=0.4pt,
+        arc=4pt,
+        left=-0.4pt, right=-0.4pt,
+        top=-0.4pt, bottom=-0.4pt,
+    }
+}
+\newcommand{\mysection}[1]{%
+    \begin{tcolorbox}[colback=headerblue, colframe=headerblue,
+                      coltext=white, boxrule=0pt, arc=0pt]
+        \textbf{#1}
+    \end{tcolorbox}
+}
+% set document information
+\title{Physik}
+\author{Julia Munishi}					% optional, delete if unchanged
+\myemail{jmunishi@ethz.ch}			% optional, delete if unchanged
+
+
+% ======================================================================
+% Begin
+% ======================================================================
+\begin{document}
+
+
+\begin{center}
+    {\LARGE\textbf{Physik}}\\[0.3em] {\large Prof. Dr. Lukas Gallmann }
+\end{center}
+% ----------------------------------------------------------------------
+
+
+% Section
+% ----------------------------------------------------------------------
+
+\section{Elektrostatik}
+\subsection{Elektrisches Feld I: Diskrete Ladungsverteilung}
+\begin{sectionbox}
+    \textbf{Elektrische Ladung:}
+
+    Es gibt positive und negative Ladungen. Ladungen gleichen Vorzeichens stossen sich ab, Ladungen verschiedenen Vorzeichens ziehen sich an.
+
+    \textbf{Quantisierung:}
+
+    De elektrische Ladung ist quantisiert - sie tritt immer in ganzzahligen Vielfachen der Elementarladung $e$ auf. Die Ladung des Elektrons ist $-e$, die des Protons ist $+e$.
+
+    \textbf{Erhaltung:}
+
+    Ladung bleibt erhalten. Sie kann weder erzeugt noch vernichtet, sondern lediglich übertragen werden. Wenn in atomaren Prozessen geladene Teilchen erzeugt oder vernichtet werden, ist die Gesamtladung der davon betroffenen Teilchen null.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Leiter und Nichtleiter:}
+
+    In Leitern ist etwa ein Elektron pro Atom delokalisiert (innerhalb des gesamten Materials frei beweglich). In Nichtleitern sind alle Elektronen lokalisiert (an Atome in der Nähe gebunden).
+
+    \textbf{Erde (Erden, Erdung):}
+
+    Ein sehr grosser Leiter, der eine unbegrenzte Menge an Ladung aufnehmen oder liefern kann (so wie die Erde), wird als Erde bezeichnet.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Ladung durch Influenz:}
+
+    Ein Leiter kann aufgeladen werden, indem man den Leiter erdet und dann eine Ladung in die Nähe des Leiters bringt, um rfeie Elektronen anzuziehen oder abzustossen. Danach trennt man die Verbingung zur Erde und entfernt die äussere Ladung aus der Nähe des Leiters.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Gravitationsgesetz}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F_G=G\frac{m_1m_2}{r^2}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+\textbf{Couloumb'sches Gesetz:}
+
+Der Betrag der elektrostatischen Kraft, die von einer Ladung $q_1$ auf eine Ladung $q_2$ im Abstand $r$ ausgeübt wird, ist:
+
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $|\boldsymbol{F}| = \frac{1}{4\pi\varepsilon_0} \frac{|q_1 q_2|}{r^2}$
+    \end{center}
+\end{tcolorbox}
+
+\textbf{Couloumb'sches Gesetz in vektorieller Form:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\boldsymbol{F} = \frac{1}{4\pi\varepsilon_0} \frac{q_1 q_2}{r^2}\boldsymbol{\hat{r}}$
+    \end{center}
+\end{tcolorbox}
+(Hierbei bezeichnet $\boldsymbol{\hat{r}}$ den Vektor der Länge eins, der in Richtung der Kraft, parallel zur Verbindungslinie zwischen $q_1$ und $q_2$ zeigt.)
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Definition Elektrisches Feld:}
+\begin{tcolorbox}[greenbox]
+    \begin{center}
+        $\boldsymbol{E}=\frac{F}{q_0}$ ($q_0$ ist klein)
+    \end{center}
+\end{tcolorbox}
+\textbf{Coulomb'sches Gesetz für das Feld einer Punktladung:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\boldsymbol{E_i} = \frac{1}{4\pi\varepsilon_0} \frac{q_1}{r_i^2}{\hat{r}_i}$
+    \end{center}
+\end{tcolorbox}
+$\hat{r_i}$ Einheitsvektor in Richtung vom Quellpunkt $i$ zum Feldpunkt $P$.
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+\textbf{Elektrisches Feld eines Systems von Punktladungen:}
+
+Das resultierende elektrische Feld in $P$, das durch eine Verteilung von Punktladungen hervorgerufen wird, ergibt sich als die Summe der Felder jeder einzelnen Ladung (es gilt Superposition):
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\boldsymbol{E} = \sum_i \boldsymbol{E}_i = \sum_i \frac{1}{4\pi\varepsilon_0} \frac{q_i}{r_i^2} \boldsymbol{\hat{r}}_i$
+    \end{center}
+\end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+\begin{minipage}{0.45\textwidth}
+        \begin{center}
+        \includegraphics[width=\linewidth]{01_Elektrische-Feldlinien-1-1536x864.jpg}
+    \end{center}
+\end{minipage}
+\begin{minipage}[c]{0.5\textwidth}
+    Das elektrische Feld kann durch elektrische Feldlinien veranschaulicht werden, die an positiven Ladungen beginnen und an negativen Ladungen enden. Die elektrische Feldstärke wird durch die Dichte der elektrischen Feldlinien angezeigt.
+    Die Feldlinien stehen orthogonal zu leitenden Oberflächen.
+\end{minipage}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Elektrische Dipole:}
+    
+    Ein System von zwei entgegengesetzt gleichen Ladungen $q$, die durch einen (kleinen) Abstand $l$ voneinander getrennt sind, nennt man einen elektrischen Dipol.
+
+    \textbf{Defintion des elektrischen Dipolmoments:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\boldsymbol{\wp} = q \boldsymbol{l}$
+        \end{center}
+    \end{tcolorbox}
+Hierbei $l$ zeigt von der negativen zur positiven Ladung.
+
+\textbf{Drehmoment eines Dipols:}
+
+In einem homogenen elektrischen Feld ist die resultierende Kraft auf einen Dipol null, aber es gibt ein Drehmoment, das versucht, den Dipol in die Richtung des Felds zu drehen:
+
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\boldsymbol{M} = \boldsymbol{\wp} \times \boldsymbol{E}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Potentielle Energie eines Dipols im elektrischen Feld:}
+    
+    Wenn wir für $\theta = 90$° das Potenzial $U_0$ gleich null wählen, dann ist die potenzielle Energie des Dipols:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{\text{pot}} = -|\wp||\boldsymbol{E}|\cos\theta = -\wp \cdot \boldsymbol{E}$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{\text{pot}} = -\wp \cdot \boldsymbol{E} + U_0$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F = \nabla(\vec{p} \cdot \vec{E}) = p \frac{dE}{dx} \quad (\alpha = 0)$
+        \end{center}    
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Polare und nichtpolare Moleküle:}
+
+Polare Moleküle haben permanente Dipolmomente, da ihre positiven und negativen Ladungszentren nicht zusammenfallen. Sie verhalten sich wie Dipole in einem elektrischen Feld. Nichtpolare Moleküle besitzen kein permanentes Dipolmoment. In einem elektrischen Feld können in ihnen Dipolmomente induziert werden.
+\end{sectionbox} \subsection{Elektrisches Feld II: Kontinuierliche Ladungsveteilungen}
+\begin{sectionbox}
+    \textbf{Das Feld einer kontinuierlichen Ladungsverteilung:}
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\boldsymbol{E} = \int \mathrm{d}\boldsymbol{E} = \int\limits_{V} \frac{1}{4\pi\varepsilon_0} \frac{\mathrm{d}q}{r^2} \hat{\boldsymbol{r}}$
+    \end{center}
+    \end{tcolorbox}
+    Hierbei ist $dq$ das Ladungselement, das durch $\rho$$dV$ gegeben ist.
+    
+    \textbf{Raumladungsdichte}:
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $dq = \rho dV$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Flächenladungsdichte}:
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $dq = \sigma dA$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Linienladungsdichte:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $dq = \lambda dl$
+        \end{center}
+    \end{tcolorbox}
+    
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Definition des elektrischen Flusses:}
+    \begin{tcolorbox}[greenbox]
+    \begin{center}
+        $\Phi_{\text{el}} = \lim_{\Delta A_i \to 0} \sum_{i} \boldsymbol{E}_i \cdot \Delta \boldsymbol{A}_i = \int_{A} \boldsymbol{E} \cdot \mathrm{d}\boldsymbol{A}$
+    \end{center}
+    \end{tcolorbox}
+    Der Index A bezeichnet hierbei das ganze Integrationsgebiet der Fläche.    
+\end{sectionbox}
+    \begin{sectionbox}
+        \textbf{Aussage des Gauss'schen Gesetzes:}
+    
+    Die Differenz aus der Anzahl der eine Oberfläche verlassenden und der in die Oberfläche eintretenden Feldlinien ist proportional zu der von der Oberfläche eingeschlossenen Gesamtladung.
+    
+    \textbf{Gauss'sches Gesetz:}
+    
+    Der Gesamtfluss durch eine geschlossene Fläche ist gleich der eingeschlossenen Gesamtladung dividiert durch $\varepsilon_0$:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\Phi_{\text{el}} = \oint_{A} \boldsymbol{E} \cdot \mathrm{d}\boldsymbol{A} = \oint_{A} E_n \, \mathrm{d}A = \frac{q_{\text{innen}}}{\varepsilon_0}$
+        \end{center}
+    \end{tcolorbox}
+    \end{sectionbox}
+\begin{sectionbox}
+    \textbf{Diskontinuität von $E_n$ bei einer Oberflächenladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\Delta E_n = E_{n,\text{\tiny +}} - E_{n,\text{\small $-$}} = \frac{\sigma}{2\varepsilon_0} - \left(-\frac{\sigma}{2\varepsilon_0}\right) = \frac{\sigma}{\varepsilon_0}$
+        \end{center}
+    \end{tcolorbox}.
+\end{sectionbox}
+\begin{sectionbox}
+        Das elektrische Feld unmittelbar ausserhalb der Leiteroberfläche steht senkrecht zur Oberfläche und hat die Normalkomponente
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $E_n = \frac{\sigma}{\epsilon_0}$
+            \end{center}
+        \end{tcolorbox}
+    Dabei ist $\sigma$ die lokale Oberflächenladungsdichte in diesem Punkt des Leiters.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Ladung auf einem Leiter:}
+
+    Im elektrostatischen Gleichgewicht ist die Ladungsdichte im Inneren eines Leiters überall gleich null. Wenn er geladen wird, verteilt sich die Ladungsdichte gleichmässig auf der Oberfläche.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Elektrische Felder homogener Ladungsverteilungen:}
+    \textbf{Linienladung unendlicher Länge:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E = \frac{1}{4\pi\epsilon_0}\frac{2\lambda}{r_\perp} = \frac{1}{2\pi\epsilon_0}\frac{\lambda}{r_\perp}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Auf der Achse eines geladenen Rings:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_z = \frac{1}{4\pi\epsilon_0}\frac{qz}{(z^2 + a^2)^\frac{3}{2}}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Auf der Achse einer geladenen Kreisscheibe:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_z = sgn(z)\frac{\sigma}{2\epsilon_0}(1-(1+\frac{r^2}{z^2})^{-1}$)
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Einer geladenen, unendlich ausgedehnten Ebene:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E = E_z = sgn(z)\frac{\sigma}{2\epsilon_0}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Einer geladenen Kugelschale:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E = \frac{1}{4\pi\epsilon_0}\frac{q}{r^2}\qquad r>r_K$
+            \\[0.2cm] 
+            $E = 0 \qquad r<r_K$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Einer homogen geladenen Vollkugel:}\\[2pt]
+    \begin{minipage}{0.5\textwidth}
+    Innerhalb der Kugel:
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $E(r)=\frac{1}{4\pi\epsilon_0}\frac{Qr}{R^3}$\\[1pt]$\quad(r<R)$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \begin{minipage}{0.5\textwidth}
+    Ausserhalb der Kugel:
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $E(r)=\frac{1}{4\pi\epsilon_0}\frac{Q}{r^2}$\\[1pt]$\quad(r\geq R)$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \\[5pt]
+    \textbf{Hierbei gilt für $sgn(z)$:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\text{sgn}(z) = \begin{cases} +1 & \text{if } z > 0 \\ 0 & \text{if } z = 0 \\ -1 & \text{if } z < 0 \end{cases}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\subsection{Das elektrische Potenzial}
+Das Potenzial $\phi$ ist eine im gesamten Raum stetige Funktion.
+\begin{sectionbox}
+    \textbf{Definition der Potenzialdifferenz:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $d\phi = \frac{dE_{el}}{q_0}= -E*ds$
+        \end{center}
+    \end{tcolorbox}
+    (für infitesimale Verschiebungen)
+    
+    \textbf{Definition der endlichen Potenzialdifferenz zwischen zwei Punkten:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\Delta\phi = \phi_b-\phi_a=\frac{\Delta E_{el}}{q_0}=-\int_a^b E*ds$
+        \end{center}
+    \end{tcolorbox}
+        Das elektrische Potenzial und die elektrische Energie einer Probeladung werden so gewählt, dass sie im selben Bezugspunkt null sind. In diesem Fall lautet die Beziehung zwischen elektrischer Energie und elektrischem Potenzial:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{el} = q_0\phi$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Potentielle Energie zwischen zwei Punktladungen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{\text{el},ij} = k \frac{q_i q_j}{r_{ij}}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Das Potenzial eines Punktladungssystems:}\\
+    \begin{center}
+        \includegraphics[width=0.65\textwidth]{Abb. 20.4.png}
+    \end{center}
+    Die senkrechte Komponente zu $\hat{r}$ trägt \textit{nichts} zum Potenzial bei, weil das Feld $E$ nur radial wirkt.\\
+    \textbf{Das Potenzial einer Punktladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\frac{1}{4\pi\epsilon_0}\frac{q}{r}-\frac{1}{4\pi\epsilon_0}\frac{q}{r_B},\quad (\phi=0 \quad bei \quad r = r_B)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Coulomb-Potenzial}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\frac{1}{4\pi\epsilon_0}\frac{q}{r},\quad(\phi=0\quad bei \quad r_i=\infty)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Potenzial eines Punktladungssystems:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\sum_{i}\frac{1}{4\pi\epsilon_0}\frac{q_i}{r_i} \quad(\phi=0 \quad bei \quad r_i = \infty, i=1,2,...)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Potenzial einer kontinuierlichen Ladungsverteilung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\int\frac{1}{4\pi\epsilon_0}\frac{dq'}{r} \quad (\phi=0 \quad bei \quad r=\infty)$
+        \end{center}
+    \end{tcolorbox}
+    $dq'$ kleines Ladungsstück, $r$ Abstand zum Feldpunkt. Gilt nur für Ladungsverteilungen in einem endlichen Volumen, sodass $\phi = 0$ bei $r = \infty$ gesetzt werden kann.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Verbundene Leiter im elektrostatischen Gleichgewicht:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U=\Delta\phi=0\Rightarrow\phi_1=\phi_2$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Potenziale von konkreten Geometrien:}\\
+    Auf der Achse eines homogen geladenen Rings:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\frac{1}{4\pi\epsilon_0}\frac{q}{\sqrt{z^2+a^2}}, \quad(\phi=0 \quad bei \quad |z|=\infty)$
+        \end{center}
+    \end{tcolorbox}
+    Auf der Achse einer homogen geladenen Scheibe:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\frac{1}{2\epsilon_0}\sigma|z|(\sqrt{1+\frac{r_s^2}{z^2}}-1), \quad(\phi=0 \quad bei\quad |z|=\infty)$
+        \end{center}
+    \end{tcolorbox}
+    In der Nähe einer unendlich ausgedehnten Ladungsebene:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\phi_0-\frac{1}{2\epsilon_0}\sigma|x|,\quad(\phi=\phi_0 \quad bei \quad x=0)$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    Geladene Kugelschale:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi = \begin{cases}
+    \dfrac{1}{4\pi\varepsilon_0} \dfrac{q}{r} & r \geq r_\mathrm{K}, \\[10pt]
+    \dfrac{1}{4\pi\varepsilon_0} \dfrac{q}{r_\mathrm{K}} & r \leq r_\mathrm{K},
+\end{cases}
+\qquad (\phi = 0 \text{ bei } r = \infty)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Potenzial einer homogen geladenen Vollkugel:}\\[3pt]
+    \begin{minipage}{0.6\textwidth}
+        Innerhalb:
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\varphi(r)=\frac{1}{4\pi\epsilon_0}\frac{Q}{2R}(3-\frac{r^2}{R^2})$\\[2pt]
+                $(r<R)$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \begin{minipage}{0.4\textwidth}
+        Ausserhalb:
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\varphi(r)=\frac{1}{4\pi\epsilon_0}\frac{Q}{r}$\\[2pt]
+                ($r\geq R$)
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \\[3pt]
+    Unendlich ausgedehnte Linienladung:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi=\frac{1}{2\pi\epsilon_0}\lambda \ln{\frac{r_B}{r}}, \quad(\phi=0 \quad bei \quad r=r_B)$
+        \end{center}
+    \end{tcolorbox}
+    
+    
+    
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Berechnung des elektrischen Felds aus dem Potenzial:}\\
+    Elektrisches Feld zeigt in Richtung der stärksten Abnahme des Potenzials:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=-\nabla\phi$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Kraft aus elektrischem Potenzial:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=qE$\\[1pt]
+            $F=-q\nabla\varphi$\\[1pt]
+            $F=-\nabla E_{pot}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Die Potenzialänderung bei der Verschiebung $ds$ einer Probeladung beträgt:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_t=-\frac{d\phi}{|ds|}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Wenn das Potenzial nur von x abhängt:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_x=-\frac{d\phi(x)}{dx}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Wenn das Potenzial nur von r abhängt:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_r=-\frac{d\phi(r)}{dr}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Ladung auf einem nicht kugelförmigen Leiter:}\\
+    Bei einem beliebig geformten Leiter ist $\sigma$ am grössten, wo der Krümmungsradius am kleinsten ist.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Zusammenhang zwischen dem Feld $E$ und dem Potenzial $\phi$:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=-\nabla\phi=-(\frac{\delta\phi}{\delta x}\hat{x}+\frac{\delta\phi}{\delta y}\hat{y}+\frac{\delta\phi}{\delta z}\hat{z})$\\oder\\
+            $\phi_b-\phi_a=-\int_a^bE*ds$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{äquipotenzialflächen.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.55\textwidth}
+        Äquipotenzialflächen sind Flächen, auf denen das elektrische Potenzial $\phi$ überall gleich ist – eine Probeladung braucht keine Arbeit um sich darauf zu bewegen.
+    \end{minipage}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Methode der Bildladungen:}\\
+    Geerdete leitende Ebene:\\
+    Bildladung:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $-Q$
+        \end{center}
+    \end{tcolorbox}
+    Kraft auf die Punktladung:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=\frac{1}{4\pi\epsilon_0}\frac{Q^2}{(2h)^2}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{\textit{Dieelektrischer Durchschlag:}}\\
+    Die Ladungsmenge eines Leiters ist begrenzt, da das umgebende Medium bei sehr hohen elektrischen Feldern leitend wird (dielektrischer Durchschlag).
+    \\ \textbf{Durchschlagfestigkeit}:\\
+    Die Durchschlagfestigkeit ist der Betrag des elektrischen Felds, bei dem es zum dielektrischen Durchschlag kommt. Durchschlagfestigkeit trockener Luft:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{max}\approx3*10^6V*m^{-1}=3MV*m^{-1}$
+        \end{center}
+    \end{tcolorbox}
+    \textit{Mehr zu Dielektrika unter Abschnitt 1.4. Die Kapazität, Dielektrika}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Elektrische Energie:}\\
+    Die elektrische Energie eines Punktladungssystems ist die Arbeit, die verrichtet werden muss, um die Ladungen aus unendlichem Abstand an ihre Ort bringen.
+    \\
+    \textbf{Von endlich ausgedehnten Punktladungen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{el}=\frac{1}{2}\sum^n_{i=1} q_i\phi_i$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Eines endlichen Leiters mit der Ladung q auf dem Potenzial $\phi$:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{el}=\frac{1}{2}q\phi$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Eines endlichen Leitersystems:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{el}=\frac{1}{2}\sum^n_{i=1} q_i\phi_i$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Arbeit und elektrische Energie:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $W = \Delta E_{\text{el}} = q \Delta \varphi$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Arbeit zum Hinzufügen einer Ladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $W_i = q_i \varphi_i$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\subsection{Die Kapazität}
+\begin{sectionbox}
+    \textbf{Definition der elektrischen Spannung:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $U=\phi_b-\phi_a$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Definition der Kapazität:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $C=\frac{q}{U}$
+        \end{center}
+    \end{tcolorbox}
+    Die Kapazität ist ein Mass für das Ladungsfassungsvermögen bei gegebener Spannung.\\[3pt]
+    \textbf{Die Kapazität eines einzelnen Leiters:} $q$ ist die Gesamtladung des Leiters, $U$ die Spannung des Leiters, also die Differenz zwischen Leiterpotenzial und Nullpotenzial im Unendlichen.\\[3pt]
+    \textbf{Kondensator}: Ein Kondensator ist eine Anordnung von zwei Leitern, die beide eine gleich grosse, aber entgegengesetzte Ladung tragen können. Üblicherweise wird ein Kondensator dadurch geladen, dass eine Ladung q von einem Leiter auf den anderen übertragen wird, sodass anschliessend ein Leiter die Ladung $+q$ und der andere die Ladung $-q$ hat. Es ist ein Bauelement zum Speichern von Ladung und Energie.\\[3pt]
+    \textbf{Die Kapazität eines Kondensators:} $q$ ist die Ladung auf einem der Leiter, $U$ die Spannung zwischen den Leitern.\\[3pt]
+    \textbf{Die Kapazität eines isolierten kugelförmigen Leiters:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $C=4\pi\epsilon_0r$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Die Kapazität eines Kugelkondensators:}\\
+    \begin{minipage}{0.45\textwidth}
+        \centering
+        \includegraphics[width=0.5\textwidth]{kugelkondensator.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $C=4\pi\epsilon_0\frac{r_2r_1}{r_2-r_1}$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+\textbf{Die Kapazität eines Plattenkondensators:}\\
+    \begin{minipage}{0.45\textwidth}
+       \begin{center}
+        \includegraphics[width=\linewidth]{plattenkondensator.png}
+       \end{center} 
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $C=\frac{q}{U}=\frac{q}{qd/(\epsilon_0A)}=\frac{\epsilon_0A}{d}$
+        \end{center}
+    \end{tcolorbox}
+    \end{minipage}
+
+    \textbf{Die Kapazität eines Zylinderkondensators:}\\
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{zylinderkondensator.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $C=\frac{2\pi\epsilon_0l}{\ln{r_2/r_1}}$\\[3pt]
+            \tiny $mit\quad r_2>r_1$
+        \end{center}
+    \end{tcolorbox}
+    \end{minipage}
+
+    
+    \textbf{Wichtig}: Bei jedem Kondensator mit Dielektrikum wird $\epsilon_0$ durch $\epsilon_0\epsilon_{rel}$ ersetzt. (Siehe Abschnitt 1.4. Die Kapazität, Dielektrika)
+    \\[3pt]
+    \textbf{Die in einem Kondensator gespeicherte Energie:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{el}=\frac{1}{2}q*U=\frac{1}{2}\frac{q^2}{C}=\frac{1}{2}C*U^2$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Die Energiedichte des elektrischen Felds:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $w_{el}=\frac{1}{2}\epsilon_0E^2$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Dielektrika:}\\
+    \textbf{\textit{Makroskopisches Verhalten:}}
+    Ein nichtleitendes Material wird Dielektrikum genannt. Eingeführt zwischen den Platten eines Kondensators, schwächt es das elektrische Feld und erhöht die Kapazität um den Faktor $\epsilon{rel}$
+    \\
+    \textbf{\textit{Mikroskopische Betrachtung:}}
+    Die Dipolmomente der Moleküle richten sich im Feld aus und erzeugen ein entgegengesetztes elektrisches Gegenfeld, das proportional zum angelegten Feld ist.
+    \\
+    \textbf{Elektrisches Feld im Dielektrikum (im Inneren)}:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=\frac{E_0}{\epsilon_{rel}}$
+        \end{center}
+    \end{tcolorbox}
+    
+    \textbf{Wirkung auf die Kapazität:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $C=\epsilon_{rel}C_0$
+        \end{center}
+    \end{tcolorbox}
+
+    \textbf{Dielektrizitätskonstante $\epsilon:$}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\epsilon=\epsilon_{rel}\epsilon_0$
+        \end{center}
+    \end{tcolorbox}
+\textbf{Typische $\varepsilon_{rel}$-Werte:}
+\begin{center}
+\begin{tabular}{ll}
+\toprule
+Material & $\varepsilon_{rel}$ \\
+\midrule
+Vakuum & 1 \\
+Luft & $\approx 1{,}0006$ \\
+Papier & $\approx 3{,}5$ \\
+Glas & $\approx 5$--$10$ \\
+Wasser & $\approx 80$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{4pt}
+    \textbf{Anwendung von Dielektrika:}
+    \\
+    1. Erhöhung der Kapazität
+    \\
+    2. Erhöhung der Durchschlagfestigkeit
+    \\
+    3. Physikalische Trennung der Leiter
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Ersatzkapazität:}\\
+    {Parallelschaltung von Kondensatoren:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $C=C_1+C_2+C_3+...$
+        \end{center}
+    \end{tcolorbox}
+    {Reihenschaltung von Kondensatoren:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{1}{C}=\frac{1}{C_1}+\frac{1}{C_2}+\frac{1}{C_3}+...$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Piezoelektrischer Effekt:}
+    In bestimmten Kristallen, die polare Moleküle enthalten, polarisiert mechanischer Druck die Moleküle, sodass sich über dem Kristall eine Spannung aufbaut. Umgekehrt erzeugt eine angelegte Spannung eine mechanische Verformung (Deformation) im Kristall.\\[2pt]
+    \textbf{Pyroelektrischer Effekt:}
+    In bestimmten Kristallen ändert eine Temperaturzunahme die Polarisation des Materials, was zur Entstehung einer Spannung über den Kristall führt.
+\end{sectionbox}
+\columnbreak
+\section{Elektrischer Strom und Magnetismus}
+\subsection{Elektrischer Strom - Gleichstromkreise}
+\begin{sectionbox}
+        \textbf{Elektrischer Strom}\\
+    Der elektrische Strom ist deiniert als die Rate des Flusses elektrischer Ladung durch eine Querschnittsfläche, wobei $\Delta t$ gegen null geht:
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $I=\frac{\Delta q}{\Delta t}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Driftgeschwindigkeit:}\\
+    Elektronen werden im Leiter durch ein elektrisches Feld beschleunigt und durch Stösse mit Gitterionen abgebremst, wodurch sie langsam driften. Für Ladungsträger in positiver Richtung gilt:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I=q(n/V)Av_d$
+        \end{center}
+    \end{tcolorbox}
+    $q=-e$ für Elektronen; $(n/V)$ Anzahldichte der freien Ladungsträger, $A$ die Querschnittsfläche des Leiters, $v_d$ die Driftgeschwindigkeit
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Hall-Effekt:}\\
+    Fliesst ein Strom $I$ durch einen Leiter der Dicke $d$ im Magnetfeld $B$
+    (senkrecht zur Stromrichtung), entsteht quer dazu eine Spannung:
+\begin{tcolorbox}[formulabox]
+    \begin{center}   
+    $U_H = \frac{I B}{n_e e d}$
+    \end{center}
+\end{tcolorbox}
+Dabei ist $n_e$ die Ladungsträgerdichte und $e$ die Elementarladung.
+\textbf{Der Hall-Koeffizient:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+    $R_H = \frac{1}{n_e e}$
+    \end{center}
+\end{tcolorbox}
+    \textbf{Teilchenzahl pro Zeit:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I=\frac{\Delta Q}{\Delta t}=\frac{Ne}{t}\Rightarrow N=\frac{It}{e}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Definition der Stromdichte:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $j=q(n/V)v_d\Rightarrow j=\frac{I}{A}$
+        \end{center}
+    \end{tcolorbox}
+    j ist ein Vektor, die Driftgeschwindigkeit gibt die Richtung an.\\
+    \textbf{Definition des Stroms:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $I=\int_S j*dA=\int_S j*\hat{n}dA$
+        \end{center}
+    \end{tcolorbox}
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{abb 22.3.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        Hierbei ist $dA$ das Flächenelement der Oberfläche und $\hat{n}$ der Vektor der Normalen von $A$ in Richtung von $dA$. Wenn $j$ und $\hat{n}$ gleich gerichtet sind, ist $j*A$ positiv - wenn es entgegengesetzt ist, negativ
+    \end{minipage}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Elektrischer Widerstand:}\\
+    \textbf{Definition des Widerstands:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $R=\frac{U}{I}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Ohm'sches Gesetz:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U=RI, \quad R=const.$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Spezifischer Widerstand r:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $R=\rho\frac{l}{A}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Temperaturkoeffizient des spezifischen Widerstands $\alpha$:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\alpha=\frac{(r-r_0)/r_0}{T-T_0}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+\textbf{Leistung:}\\
+    \textbf{Einem Bauelement zugeführte Leistung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P=IU$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Leistung am Widerstand:
+    }
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P=\frac{U^2}{R}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{In einem Ohm'schen Widerstand umgesetzte Leistung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P=IU_R=RI^2=\frac{U_R^2}{R}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Spannungsquellen:}\\
+    Eine Spannungsquelle ist ein Bauelement, das einem Stromkreis elektrische Energie zuführt.\\
+    \textbf{Leistung einer Spannungsquelle:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P=\frac{(\Delta q)U_Q}{\Delta t}=IU_Q$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    Eine \textbf{ideale Batterie} ist eine Spannungsquelle, an deren Klemmen unabhängig vom Batteriestrom eine konstante Spannung abgegriffen werden kann.\\
+    Eine \textbf{reale Batterie} kann als Reihenschaltung einer idealen Batterie und eines kleinen Ohm'schen Widerstands, des Innenwiderstands $R_{in}$ betrachtet werden.\\
+    \textbf{Insgesamt gespeicherte Energie:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{el}=qU_0$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Maximale Leistungsabgabe:}
+    Eine Quelle mit Innenwiderstand $R_\text{in}$ gibt die maximale Leistung
+    an den Lastwiderstand $R_\text{Last}$ ab, wenn:
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $R_\text{Last} = R_\text{in}$
+    \end{center}
+    \end{tcolorbox}
+    Der Verlust am Innenwiderstand beträgt dann:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P_\text{in} = R_\text{in} I^2$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Ersatzwiderstand:}\\
+    \textbf{Reihenschaltung Ohm'scher Widerstände:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $R=R_1+R_2+R_3+...$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Parallelschaltung Ohm'scher Widerstände:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{1}{R}=\frac{1}{R_1}+\frac{1}{R_2}+\frac{1}{R_3}+...$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Kirchhoff'sche Regeln}:\\
+    \textbf{Maschenregel:}\\
+    \begin{minipage}{0.5\textwidth}
+        \includegraphics[width=\linewidth]{maschenregel.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.45\textwidth}
+        Beim Durchlaufen einer geschlossenen Schleife eines Stromkreises ist die Summe aller Spannungen (Potenzialänderungen) in dieser Schleife gleich null.
+    \end{minipage}\\[0.2pt]
+    \textbf{Knotenregel:}\\
+    \begin{minipage}{0.5\textwidth}
+        \includegraphics[width=\linewidth]{knotenregel.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.45\textwidth}
+        Die Summe aller Ströme in einem Stromkreis, die zu einem Verzweigungspunkt hin fliessen, ist gleich der Summe aller Ströme, die von diesem Punkt weg fliessen.
+    \end{minipage}
+    \\[10pt]
+    \textbf{Vorzeichenregel für die Potenzialänderung über einen Ohm'schen Widerstand:}\\
+    In jeder Masche des Stromkreises bezeichnen wir die positive Stromrichtung mit einem Pfeil. Beim Durchlaufen eines Ohm'schen Widerstands in Pfeilrichtung ist die Potenzialdifferenz $U_R$ gleich $-RI$; beim Durchlaufen eines Ohm'schen Widerstanda entgegen der Pfeilrichtung ist die Potenzialänderung $U_R$ gleich $+RI$.\\[3pt]
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Spannungsteiler:}\\
+Bei zwei in Reihe geschalteten Widerständen $R_1$ und $R_2$ an der
+Gesamtspannung $U$ gilt für die Spannung an $R_2$:
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $U_2 = U \cdot \frac{R_2}{R_1 + R_2}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Wheatstone-Brücke:}\\
+Die Brücke ist abgeglichen (kein Strom durch das Galvanometer), wenn:
+\begin{tcolorbox}[formulabox]
+\begin{center}
+    $\frac{R_1}{R_2} = \frac{R_3}{R_x}
+    \quad \Longrightarrow \quad
+    R_x = \frac{R_2 R_3}{R_1}$
+\end{center}
+\end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+   \textbf{Amperemeter}: kleiner Widerstand, Reihenschaltung.\\
+\textbf{Voltmeter}: grosser Widerstand, Parallelschaltung.\\
+\textbf{Ohmmeter}: misst Widerstand (Batterie + Galvanometer + Widerstand in Reihe).
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Entladung eines Kondensators:}\\
+    \textbf{Zeitlicher Verlauf der Ladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $q(t)=q_0e^{-t/(RC)}=q_0e^{-t/\tau}$
+        \end{center}
+    \end{tcolorbox}
+
+    \textbf{Zeitlicher Verlauf des Stroms:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I(t)=-\frac{dq}{dt}=\frac{U_{C, 0}}{R}e^{-t/(RC)}=I_0e^{-t/\tau}$
+        \end{center}
+    \end{tcolorbox}
+
+    \textbf{Definition der Zeitkonstante des RC-Stromkreises:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\tau=RC$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Aufladung eines Kondensators:}\\
+    \textbf{Zeitlicher Verlauf der Ladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $q(t)=CU[1-e^{-t/(RC)}]=q_E(1-e^{-t/\tau})$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Zeitlicher Verlauf des Stroms:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I(t)=\frac{U}{R}e^{-t/(RC)}=I_0e^{-t/\tau}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\subsection{Das Magnetfeld}
+\begin{sectionbox}
+    \textbf{Magnetische Kraft auf ein bewegtes geladenes Teilchen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=qv\times B$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Lorentz-Kraft (gesamt):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\vec{F} = q(\vec{E} + \vec{v} \times \vec{B})$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Betrag der Lorentzkraft:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=|q|vB\sin{\theta}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Bahnradius im Magnetfeld:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $r=\frac{mv}{|q|B}$
+        \end{center}
+    \end{tcolorbox}
+    
+    \textbf{Magnetische Kraft auf ein Stromelement:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $dF=Idl\times B$
+        \end{center}
+    \end{tcolorbox}
+
+    \textbf{Magnetische Kraft auf einen stromdurchflossenen Leiterabschnitt:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=Il\times B$
+        \end{center}
+    \end{tcolorbox}
+
+    \begin{minipage}{0.34\textwidth}
+        \includegraphics[width=\linewidth]{magnetfeld.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.66\textwidth}
+        Die magnetischen Feldlinien eines Stabmagneten haben werder Anfang noch Ende. Sie treten am Nordpol aus und am Südpol wieder ein. Sie bilden geschlossene Schleifen oder setzen sich bis ins Unendliche fort.
+    \end{minipage}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Bewegung von Punktladungen:}
+    Ein Teilchen mit der Masse $m$ und der Ladung $q$, das sich mit der Geschwindigkeit $v$ in einer Ebene senkrecht zur Richtung eines homogenen Magnetfelds bewegt, beschreibt eine Kreisbahn. Periode und Frequenz der Kreisbewegung hängen weder vom Radius der Bahn noch von der Geschwindigkeit des Teilchens ab.\\
+    \textbf{Bewegung auf Kreisbahn:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{q}{m}vB=\frac{v^2}{r}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Beschleunigung gerladener Teilchen durch Spannung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $qU=\frac{1}{2}mv^2$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+    \textbf{Kinetische Energie geladener Teilchen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{kin}=\frac{1}{2}mv^2$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Zyklotronperiode:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $T=\frac{2\pi m}{|qB|}$
+        \end{center}
+    \end{tcolorbox}
+    Die Zyklotronperiode ist die Zeit, die ein geladenes Teilchen braucht um einen vollständigen Kreis im Magnetfeld zu machen.\\
+    \textbf{Zyklotronfrequenz:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $v=\frac{1}{T}=\frac{|qB|}{2\pi m}$
+        \end{center}
+    \end{tcolorbox}
+    Die Zyklotronfrequenz entspricht der Anzahl Umläufe, die ein Teilchen pro Sekunde macht.\\
+    \textbf{Geschwindigkeitsfilter:}
+    Ein Geschwindigkeitsfilter besteht aus einem elektrischen und einem magnetischen Feld, die aufeinander senkrecht stehen (gekreuzte Felder) und deren Kraftwirkung sich für ein Teilchen mit der Geschwindigkeit $v$ kompensiert:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $|v|=\frac{|E|}{|B|}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Thomsons Versuch zur Bestimmung von $q/m$:}
+    Die Ablenkung eines geladenen Teilchens  in einem elektrischen Feld hängt von der Geschwindigkeit des Teilchens ab und ist proportional zu dessen Ladung-Masse-Verhältnis $q/m$. Thomson legte die Geschwindigkeit von Teilchen aus Kathodenstrahlen mithilfe gekreuzter Felder fest und ermittelte $q/m$ durch anschliessende Ablenkung der Teilchen in einem elektrischen Feld. Er wies nach, dass alle Kathodenstrahlen aus teilchen mit einem bestimmten Ladung-Masse-Verhältnis bestehen. Wir nennen diese Teilchen Elektronen.\\[3pt]
+    \textbf{Spezifische Ladung (Thomson):}
+    Aus der Kombination von Geschwindigkeitsfilter ($v = E/B$) und
+    Beschleunigungsspannung $U_\text{acc}$ folgt:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+        $\frac{q}{m} &= \frac{E^2}{2 \, U_\text{acc} \, B^2}$
+        \end{center}
+    \end{tcolorbox}
+    
+    \textbf{Massenspektrometer:}
+    Das Ladung-Masse-Verhältnis $q/m$ eines Ions mit bekannter Geschwindigkeit kann durch Messung des Radius der Kreisbahn bestimmt werden, auf der sich das Ion in einem MAgnetfeld bekannter Stärke bewegt.
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Magnetisches Dipolmoment einer Leiterschleife:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\mu=nIA$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Potentielle Energie eines magnetischen Dipols:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{pot}=-\mu B$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Drehmoment auf eine Leiterschleife:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $M=\mu\times B$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Resultierende Kraft:}\\
+    Die resultierende Kraft auf eine Leiterschleife in einem homogenen Magnetfeld ist null.
+\end{sectionbox}
+\subsection{Quellen des Magnetfelds}
+\begin{sectionbox}
+    1. Magnetfelder werden von bewegten Ladungen, also von Strömen, erzeugt.\\
+    2. Das Biot-Savart'sche Gesetz gibt das von einem Stromelement erzeugte Magnetfeld an.\\
+    3. Das Ampère'sche Gesetz erfasst den Zusammenhang zwischen dem Linienintegral des Magnetfelds entlang einer geschlossenen Kurve und dem Strom, der durch eine beliebeige, von dieser Kurve umschlossene Fläche tritt.\\
+    4. Der Magnetisierungsvektor $M$ beschreibt das magnetische Moment eines Stoffs pro Volumeneinheit.\\
+    5. Die klassische Beziehung $\mu=(q/(2m))L$ folgt aus den Definitionen des Drehimpulses und des magnetischen Moments.
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Magnetfeld einer bewegten Punktladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\frac{\mu_0}{4\pi}\frac{qv\times \hat{r}}{r^2}$
+        \end{center}
+    \end{tcolorbox}
+    $\hat{r}$ ist ein Einheitsvektor, der von der Ladung $q$ zum Punkt P des Felds zeigt\\
+    \textbf{Magnetfeld eines Stromelements (Biot-Savart'sches Gesetz):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $dB=\frac{\mu_0}{4\pi}\frac{Idl\times\hat{r}}{r^2}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetfeld im Mittelpunkt einer Leiterschleife:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\frac{\mu_0}{4\pi}\frac{I}{r^2_{LS}}2\pi r_{LS}=\frac{\mu_0I}{2r_{LS}}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetfeld auf der Achse einer Leiterschleife:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B_z=\frac{\mu_0}{4\pi}\frac{2\pi r^2_{LS}I}{(z^2+r^2_{LS})^{3/2}}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Im Inneren einer langen Spule, weit von den Enden entfernt:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B_z=\mu_0(n/l)I$
+        \end{center}
+    \end{tcolorbox}
+    mit $(n/l)$ als der Anzahl der Windungen pro Längeneinheit\\
+    \textbf{Magnetfeld eines geraden Leiterabschnitts:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\frac{\mu_0}{4\pi}\frac{I}{r_\perp}(\sin{\theta_2}-\sin{\theta_1})=\frac{\mu_0}{4\pi}\frac{I}{r_\perp}(\cos{\phi_1}-\cos{\phi_2})$
+        \end{center}
+    \end{tcolorbox}
+    $r_\perp$ senkrechte Abstand zwischen Feldpunkt $P$ und Achse des Leiters, $\phi_1$ und $\phi_2$ sind Winkel, die die Verbindungslinien zwischen $P$ und den Endpunkten des Leiters mit der Achse einschliessen.\\[5pt]
+    \textbf{Magnetfeld eines langen, geraden Leiters:}
+    Es gilt die Gleichung "Magnetfeld eines geraden Leiterabschnitts" mit $\phi_1=0°$ und $\phi_2=180°$; alternativ kann die Beziehung aus dem Ampère'schen Gesetz hergeleitet werden.\\
+    \textbf{Magnetfeld auf der Achse eines magnetischen Dipols:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B_z=\frac{\mu_0}{4\pi}\frac{2\mu}{|z|^3}$
+        \end{center}
+    \end{tcolorbox}
+    Hierbei ist $\mu=I\pi r^2_{LS}$ das magnetische Moment der Leiterschleife.\\
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Magnetfeld auf der Achse einer Spule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B_z=\frac{1}{2}\mu_0\frac{n}{l}I(\frac{z-z_1}{\sqrt{(z-z_1)^2+r^2_{LS}}}-\frac{z-z_2}{\sqrt{(z-z_2)^2+r^2_{LS}}})$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Magnetfeld eines unendlich langen geraden Leiters:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\frac{\mu_0}{4\pi}\frac{2I}{r_\perp}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Kraft zwischen zwei parallelen Leitern (pro Längeneinheit, wenn unendlich diese Formel verwenden, wenn endlich die Untere verwenden):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{F}{l} = \frac{\mu_0 I_1 I_2}{2\pi r}$
+        \end{center}
+    \end{tcolorbox}
+    Gleichsinnige Ströme ziehen sich an, gegensinnige stossen sich ab.\\[3pt]
+    \textbf{Kraft zwischen zwei parallelen Leitern:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=\frac{\mu_0I_1I_2l}{2\pi d}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetfeld eines langen, geraden Leiters:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\frac{\mu_0I}{2\pi r^2_{LD}}r_\perp\quad(r_\perp\leq r_{LD})\quad bzw.$\\[5pt]$B=\frac{\mu_0}{2\pi}\frac{I}{r_{\perp}}\quad(r_\perp\geq r_{LD})$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetfeld innerhalb einer dicht gewickelten Ringspule:}\\
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{ringspule.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.55\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $B=\frac{\mu_0nI}{2\pi r}\quad a<r<b$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Magnetfeldlinien:} Magnetfeldlinien beginnen und enden nicht an einem Punkt des Raums, sonder bilden entweder geschlossene Schleifen doer setzen sich bis ins Unendliche fort.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Gauss'scher Satz für Magnetfelder:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi_{mag}=\oint_A B*\hat{n}dA=\oint_AB_ndA=0$
+        \end{center}
+    \end{tcolorbox}
+    Hierbei ist $B_n$ die Normalkomponente von B bezüglich des Flächenelements $dA$.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Magnetische Pole:}
+    Magnetische Pole treten stets paarweise auf (Nord- und Südpol). Isolierte Monopole wurden bisher noch nicht nachgewiesen.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Ampère'sches Gesetz (C ist eine geschlossene Kurve):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint_CB_tdl=\oint_CB*dl=\mu_0I_C$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Kreisförmiger Ampère'scher Weg:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint Bdl=B(2\pi r)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Gültigkeit des Ampère'schen Gesetzes:}
+    Das Ampère'sche Gesetz gilt nur für kontinuierliche, im Raum stetige Ströme. Es kann angewandt werden zur Herleitung von Ausdrücken für das Magnetfeld in Situationen mit einem hohen Grad an Symmetrie (wie einem langen, geraden, stromdurchflossenen Leiter oder einer langen, dicht gewickelten Zylinderspule)
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Magnetismus in Materie:}
+    Nach ihrem Verhalten in Magnetfeldern unterscheidet man paramagnetische, ferromagnetische und diamagnetische Materialien.\\
+    \textbf{Paramagnetismus:} Paramagnetische Materialien haben permanente magnetische Momente, die ohne äusseres Feld zufällig orientiert sind. Im Feld richten sie sich teilweise aus und verstärken das Gesamtfeld leicht. Bei Zimmertemperatur verhindert die thermische Bewegung eine vollständige Ausrichtung.\\
+    \textbf{Curie'sches Gesetz:}\\
+    In schwachen Feldern ist die Magnetisierung näherungsweise proportional zum äusseren Feld und umgekehrt proportional zur absoluten Temperatur.
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $M=\frac{1}{3}\frac{\mu B_{aus}}{k_BT}M_S$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Ferromagnetismus:} Ferromagnetische Materialien besitzen kleine Bereiche (Weiß'sche Bezirke), in denen die magnetischen Momente ausgerichtet sind. Ohne äusseres Feld sind diese Bezirke zufällig orientiert, sodass kein Gesamtfeld entsteht. Im äusseren Feld richten sie sich aus und erzeugen ein starkes zusätzliches Magnetfeld. Bei magnetisch harten Materialien bleibt diese Ausrichtung auch nach Abschalten des Felds erhalten – es entsteht ein Permanentmagnet.\\[3pt]
+    \textbf{Diamagnetismus:} Diamagnetische Materialien haben ohne äusseres Feld kein magnetisches Moment, da sich die Momente aller Elektronen gegenseitig aufheben. Ein äusseres Feld induziert ein kleines entgegengesetztes Moment, das das Feld leicht abschwächt. Dieser Effekt ist temperaturunabhängig. Supraleiter sind perfekte Diamagneten mit einer Suszeptibilität von $-1$.\\[3pt]
+    \textbf{Magnetisierung:}
+    Ein magnetisiertes Material wurd durch seinen Magnetisierungsvektor $M$ beschrieben, definiert als das resultierende magnetische Dipolmoment pro Volumeneinheit des Materials:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $M=\frac{d\mu}{dV}$
+        \end{center}
+    \end{tcolorbox}
+    Das Magnetfeld eines homogen magnetisierten Zylinders entspricht dem Feld, das der Zylinder erzeugen würde, wenn an seiner Oberfläche ein Strom $I$ pro Längeneinheit fliessen würde, der die Magnetisierung $M$ bewirkt. Dieser Oberflächenstrom ist auf die Bewegung atomarer Ladungen innerhalb des Zylinders zurückzuführen und wird Ampère'scher Strom genannt.
+\end{sectionbox}
+\begin{sectionbox}
+     \textbf{Magnetfeld in magnetischen Materialien:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=B_{aus}+\mu_0M$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetische Suszeptibilität $\chi_{mag}$}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $M=\chi_{mag}\frac{B_{aus}}{\mu_0}$
+        \end{center}
+    \end{tcolorbox}
+    $\chi_\text{mag}$ ist klein und positiv bei paramagnetischen Materialien (temperaturabhängig), klein und negativ bei diamagnetischen Materialien (temperaturunabhängig), und $-1$ bei Supraleitern. Bei ferromagnetischen Materialien hängt die Magnetisierung zusätzlich von der Vorgeschichte des Materials ab.
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+    \textbf{Relative Permeabilität:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\mu_{rel}B_{aus}\quad mit\quad \mu_{rel}=1+\chi_{mag}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Magnetische Momente von Atomen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\mu=\frac{q}{2m}L$
+        \end{center}
+    \end{tcolorbox}
+    mit $L$ als Bahndrehimpuls des Teilchens.\\[3pt]
+    \textbf{Bohr'sches Magneton:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\mu_B = \frac{e \hbar}{2 m_e} = 9{,}274 \times 10^{-24} \, \frac{\text{J}}{\text{T}}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\subsection{Die magnetische Induktion}
+\begin{sectionbox}
+    Die Selbstinduktivität eines Bauelemnts bringt die Beziehung zwischen dem magnetischen Fluss durch das Element und der Stromstärke zum Ausdruck.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Definition Magnetischer Fluss:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\phi_{mag}=\int_A B*dA=\int_AB_ndA$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetischer Fluss bei homogenem Feld und n-windiger Spule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi_{mag}=n|B||A|\cos{\theta}$
+        \end{center}
+    \end{tcolorbox}
+    mit $A$ als ebener Fläche, die von einer Windung umschlossen wird.\\[3pt]
+    \textbf{Magnetischer Fluss in einem Stromkreis:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi_{mag}=LI$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetischer Fluss in zwei benachbarten Stromkreisen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi_{mag, 1}=L_1I_1+L_{12}I_2$\\
+            $\phi_{mag, 2}=L_2I_2+L_{21}I_1$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+        \textbf{Faraday'sches Gesetz (auch für Induktion durch Bewegung):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_{ind}=-\frac{d\phi_{mag}}{dt}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Induzierte Ladung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $Q=\frac{\Delta\phi_{mag}}{R}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Induktion (zeitabhängiges Magnetfeld, C stationär):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_{ind}=\oint_C E*dl$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+    \textbf{Induktionsspannung in einem $\perp$ zu seiner Längsachse und zu $B$ bewegten Stab:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_{ind}=|v||B|l$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Induzierte Spannung bei rotierender Spule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\phi(t)=NBA\cos({\omega t})$\\[1pt]
+            $U_{ind}(t)=NBA\omega \sin({\omega t})$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Selbstinduktion(Gegenspannung):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_{ind}=-L\frac{dI}{dt}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Induktionsspannung durch Bewegung:}
+    Durch die Bewegung eines Leiters in einem Magnetfeld wird eine Spannung induziert.
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Lenz'sche Regel:}
+    Die von einer Zustandsänderung verursachte Induktionsspannung ist stets so gerichtet, dass sie ihrer Ursache entgegenzuwirken sucht.\\
+    \textbf{Alternative Formulierung:}
+    Ändert sich der magnetische Fluss durch eine Fläche, so wird ein Strom induziert, der seinerseits ein Magnetfeld und damit einen magnetischen Fluss durch dieselbe Fläche, aber mit relativ zur ursprünglichen Flussänderung umgekehrtem Vorzeichen hervorruft.
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Definition der Selbstinduktion:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\phi_{mag}=LI$
+        \end{center}
+    \end{tcolorbox}
+    Dabei ist der Proportionalitätsfaktor $L$ die Selbstinduktivität der Spule.\\[3pt]
+    \textbf{Selbstinduktivität einer Zylinderspule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $L=\frac{\phi_{mag}}{I}=\mu_0(\frac{n}{l})^2Al$
+        \end{center}
+    \end{tcolorbox}
+
+    \textbf{Definition der Gegeninduktion:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $L=\frac{\phi_{mag21}}{I_1}=\frac{\phi_{mag12}}{I_2}$ oder \\[4pt]
+            $\phi_{mag12}=L_{12}I_1$
+        \end{center}
+    \end{tcolorbox}
+    Dabei ist die Grösse $L_{12}$ die Gegeninduktivität der beiden Stromkreise.\\[3pt]
+    \textbf{Gegeninduktivität (mit Windungszahl):}
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $L_{21} = \frac{N_2 \,\Phi_{21}}{I_1} = L_{12}$
+    \end{center}
+    \end{tcolorbox}
+    \textbf{Die induzierte Spannung im zweiten Stromkreis durch Änderung von $I_1$:}
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $U_{\text{ind},2} = -L_{12} \frac{dI_1}{dt}$
+    \end{center}
+    \end{tcolorbox}
+    \textbf{Gegeninduktivität koaxialer Spulen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $L_{21}=\mu_0n_1n_2\pi r^2_1*l$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{In einer Spule gespeicherte Energie:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{mag}=\frac{1}{2}LI^2$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Gesamtenergie aus Energiedichte:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=w_{mag}V$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Energiedichte des Magnetfelds:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $w_{mag}=\frac{B^2}{2\mu_0}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Volumen eines Torus/Ringspule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $V=2\pi r*\pi r^2_S$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Windungszahl einer Ringspule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $n=\frac{l_{Draht}}{2\pi r_S},\quad \frac{n}{l}=\frac{n}{2\pi r}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{RL-Stromkreise:}\\[3pt]
+    \textbf{Spannungsabfall an einer Spule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_L=U_{ind}-IR=-L\frac{dI}{dt}-IR$
+        \end{center}
+    \end{tcolorbox}
+    Hierbei ist $R$ der Innenwiderstand der Spule.\\[5pt]
+    \textbf{Energiezufuhr aus einer Spannungsquelle an einer Spule:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I(t)=\frac{U_0}{R}(1-e^{-t/\tau})=I_E(1-e^{-t/\tau})$
+        \end{center}
+    \end{tcolorbox}
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{graphik.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        $\tau=\frac{L}{R}$ $\rightarrow$ Zeitkonstante\\[3pt]
+        Bei $t=\tau$: Strom hat 63\% von $I_E$ erreicht.\\[3pt]
+        Die Spule verhindert einen sofortigen Stromanstieg. Je grösser $L$ und je kleiner $R$, desto langsamer nähert sich der Strom seinem Maximalwert.
+    \end{minipage}\\[5pt]
+    \textbf{Abbau der Feldenergie einer Spule über einen Widerstand:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I(t)=I_0*e^{-t/\tau}$
+        \end{center}
+    \end{tcolorbox}
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{graphik umgekehrt.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.55\textwidth}
+        $I_0 \rightarrow$ Anfangsstrom beim Abschalten\\[3pt]
+        $\tau=L/R\rightarrow$ Zeitkonstante\\[3pt]
+        Bei $t=\tau$: Strom hat noch 37\% von $I_0$\\[3pt]
+        Nach dem Abschalten gibt die Spule ihre gespeicherte Energie über den Widerstand ab, wodurch der Strom exponentiell auf null abfällt.
+    \end{minipage}
+\end{sectionbox}
+\subsection{Wechselstromkreise}
+\begin{sectionbox}
+    \textbf{1.} Der Blindwiderstand von Kondensatoren und Spulen ist mit einem Ohm'schen Widerstand vergleichbar.\\
+    \textbf{2.} Die Impedanz, eine frequenzabhängige Eigenschaft von Wechselstromkreisen (oder einzelnen Maschen eines Kreises), ist dem Widerstand eines Gleichstromkreises analog.\\
+    \textbf{3.} Zeiger sind Vektoren im zweidimensionalen Raum, mit deren Hilfe wir Phasenbeziehungen in Stromkreisen darstellen können.\\
+    \textbf{4.} Stimmt die Generatorfrequenz mit der Eigenfrequenz eines Schwingkreises überein, so bezeichnet man dies als Resonanz.
+\end{sectionbox}
+\begin{sectionbox}
+\textbf{Wechselstromgeneratoren:}
+Eine Wechselstromgenerator wandelt mechanische Energie in elektrische Energie um. Die mechanische Energie dient dazu, entweder eine stromdurchflossene Spule in einem Magnetfeld oder einen Magneten in einer stromdurchflossenen Spule zu drehen.\\[3pt]
+\textbf{Generatorspannung:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $U_{ind}(t)=U_{ind,max}\cos({\omega t+\delta})$
+    \end{center}
+\end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Definition der effektiven Stromstärke:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $I_{eff}=\sqrt{\langle I^2\rangle}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Beziehung zwischen effektiver und maximaler Stromstärke:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I_{eff}=\frac{1}{\sqrt{2}}I_{max}$
+        \end{center}
+    \end{tcolorbox}
+\textbf{Wechselstrom am Ohm'schen Widerstand (\small Strom und Spannung in Phase):}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $I_{eff}=\frac{U_R, eff}{R}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Wechselstrom an einer Spule (\small Spannung eilt Strom um 90° voraus):}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $I_{eff}=\frac{U_{L,eff}}{\omega L}=\frac{U_{L, eff}}{X_L}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Wechselstrom an einem Kondensator (\small Strom eilt Spannung um 90° voraus):}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $I_{eff}=\frac{U_{C,eff}}{1/\omega C}=\frac{U_{C,eff}}{X_C}$
+    \end{center}
+\end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Definition des induktiven Blindwiderstands:}
+    $\rightarrow$ Spule speichert Energie im Magnetfeld
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $X_L=\omega L$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Zusammenhang Kreisfrequenz und Frequenz:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\omega=2\pi f$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Definition des kapazitiven Blindwiderstands:}
+    $\rightarrow$ Kondensator speichert Energie im elektrischen Feld
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $X_C=\frac{1}{\omega C}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Mittlere umgesetzte Leistung am Ohm'schen Widerstand:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\langle P\rangle=U_{R,eff}I_{eff}=RI^2_{eff}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+    \textbf{Mittlere umgesetzte Leistung an einer Spule oder einem Kondensator:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\langle P\rangle=0$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Transformatoren:}\\[3pt]
+    \textbf{Zweck:} Verlustfreie Änderung einer Wechselspannung.\\
+    \textbf{Spannungsverhältnis:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_2=\frac{n_2}{n_1}U_1$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Stromverhältnis beim Transformator:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{I_2}{I_1}=\frac{n_1}{n_2}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Idealer Transformator (ohne Verluste):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_{1,eff}I_{1,eff}=U_{2,eff}I_{2,eff}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{LC- und RLC-Reihenschaltung:}\\[3pt]
+    \textbf{Eigenfrequenz:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\omega_0=\frac{1}{\sqrt{LC}}$
+        \end{center}
+    \end{tcolorbox}
+    Kondensator und Spule tauschen periodisch Energie aus (elektrisch $\leftrightarrow$ magnetisch)\\
+    Mit Widerstand R: Schwingung wird gedämpft (Energie geht als Wärme verloren)
+\end{sectionbox}
+\begin{sectionbox}
+        \textbf{Zeigerdiagramm RLC-Reihenschaltung:}\\[3pt]
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{zeigerdarstellung.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.55\textwidth}
+        \textbf{Definition:} Zeiger = rotierende Vektoren, drehen entgegen Uhrzeigersinn mit $\omega$\\
+        \textbf{Phasenbeziehungen:}\\
+        -$U_R$ in Phase mit $I$\\
+        -$U_L$ eilt $I$ um 90° voraus\\
+        -$U_C$ eilt $I$ um 90° nach\\[3pt]
+        \textbf{Gesamtspannung:}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $U_G=U_R+U_L+U_C$ (vektorielle Summe)
+            \end{center}
+        \end{tcolorbox}
+        \textbf{Phasenwinkel:} $\delta$ zwischen $U_G$ und $I$
+    \end{minipage}
+    \end{sectionbox}
+\begin{sectionbox}
+        \textbf{Erzwungene Schwingungen in RLC-Schwingkreisen:}\\[3pt]
+    \textbf{Generatorspannung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $U_G(t)=U_{G,max}\cos({\omega t})$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Stromstärke:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I(t)=\frac{U_{G,max}}{Z}\cos({\omega t-\delta})$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Impedanz Z:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $Z=\sqrt{R^2+(X_L-X_C)^2}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Phasenkonstante $\delta$:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\tan(\delta)=\frac{X_L-X_C}{R}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Mittlere Leistung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\langle P\rangle=RI^2_{eff}=U_{G,eff}I_{eff}\cos{\delta}$\\[3pt]
+            $\langle P\rangle=\frac{\omega^2 R}{(\omega^2-\omega_0^2)^2L^2+\omega^2R^2}U^2_{G,eff}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Leistungsfaktor:} Die Grösse $\cos{\delta}$ in der Gleichung "Mittlere Leistung" wird Leistungsfaktor des Schwingkreises genannt. Im Resonanzfall ist $\delta=0$, $\cos{\delta}=1$ und $\langle P\rangle=U_{G,eff}I_{eff}$\\[3pt]
+    \textbf{Momentane Leistung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P(t)=U(t)*I(t)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Momentane Leistung bei einem Widerstand:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P(t)=\frac{U(t)^2}{R}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Resonanz:} Ist die effektive Stromstärke maximal, so kommt der Schwingkreis zur Resonanz. Die Resonanzbedingungen lauten:\\
+    \begin{minipage}{0.35\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $X_L=X_C$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \begin{minipage}{0.65\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $Z=\sqrt{R^2+(X_L-X_C)^2}=R$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \begin{minipage}{0.35\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\delta=0$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \begin{minipage}{0.65\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\omega=\omega_0=\frac{1}{\sqrt{LC}}$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Gütefaktor:}\\
+    Die Breite der Resonanz wird durch den Gütefaktor $Q$ charakterisiert:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $Q=\frac{\omega_0 L}{R}$
+        \end{center}
+    \end{tcolorbox}
+    Ist die Resonanz hinreichend schmal ("scharf"), so gilt die Näherung:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $Q=\frac{\omega_0}{\Delta\omega}=\frac{\nu_0}{\Delta\nu}$
+        \end{center}
+    \end{tcolorbox} 
+\end{sectionbox}
+\columnbreak
+\section{Elektrodynamik und elektromagnetische Wellen}
+\subsection{Die Maxwell'schen Gleichungen - Elektromagnetische Wellen}
+\begin{sectionbox}
+    \textbf{Der Maxwell'sche Verschiebungsstrom:} Das Ampère'sche Gesetz lässt sich so verallgemeinern, dass es auch auf Situationen mit nicht stationärem (und räumlich nicht kontinuierlichem) Strom angewendet werden kann. Dazu wird der reale Strom $I$ durch den verallgemeinerten Strom $I+I_V$ ersetzt\\[3pt]
+    \textbf{Definition des Verschiebungsstroms:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $I_V=\epsilon_0\frac{d\phi_{el}}{dt}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Plattenkondensator - Feldänderung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=\frac{Q}{\epsilon_0A}\Rightarrow\frac{dE}{dt}=\frac{1}{\epsilon_0A}\frac{dQ}{dt}=\frac{I}{\epsilon_0A}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Verallgemeinerte Form des Ampère'schen Gesetzes:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint_CB*dl=\mu_0(I+I_V)=\mu_0I+\mu_0\epsilon_0\frac{d\phi_{el}}{dt}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Die Maxwell'schen Gleichungen:} Die Maxwell'schen Gleichungen fassen die Gesetze der Elektrizität und des Magnetismus zusammen.\\
+    \textbf{Gauss'scher Satz für das elektrische Feld:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint_AE_ndA=\frac{1}{\epsilon_0}q_{innen}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Gauss'scher Satz für das Magnetfeld (isolierte magnetische Pole gibt es nicht:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint_AB_ndA=0$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Faraday'sches Gesetz (Induktion durch Bewegung nicht enthalten:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint_C E*dl=-\frac{d}{dt}\int_AB_ndA=-\int_A\frac{\partial B_n}{\partial t}dA$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Modifiziertes Ampère'sches Gesetz:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\oint_CB*dl=\mu_0(I+I_V)=\mu_0I+\mu_0\epsilon_0\int_A\frac{\partial E_n}{\partial t}dA$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Maxwell'sche Gelichungen (Differentialform):}
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\nabla \cdot \vec{E} = \frac{\rho}{\varepsilon_0}$
+    \end{center}
+    \end{tcolorbox}
+        \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\nabla \cdot \vec{B} = 0$
+    \end{center}
+    \end{tcolorbox}
+        \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\nabla \times \vec{E} = -\frac{\partial \vec{B}}{\partial t}$
+    \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\nabla \times \vec{B} = \mu_0 \vec{j} + \mu_0\varepsilon_0 \frac{\partial \vec{E}}{\partial t}$
+    \end{center}
+    \end{tcolorbox}
+    \textbf{Magnetfeld zwischen Kondensatorplatten:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $B=\frac{\mu_0I_Vx}{2\pi r^2}\quad$ Für$\quad x<r$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Wellengleichung für den elektrischen Feldvektor:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{\partial^2E}{\partial x^2}=\frac{1}{c^2}\frac{\partial^2E}{\partial t^2}$
+        \end{center}
+    \end{tcolorbox}
+        \textbf{Wellengleichung für den magnetischen Feldvektor:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{\partial^2B}{\partial x^2}=\frac{1}{c^2}\frac{\partial^2B}{\partial t^2}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Ebene Welle:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=E_0\cos{(2\pi (ft-\frac{x}{\lambda}))}\Rightarrow E=E_0\cos{(\omega t-kx)}$\\[1pt]
+            $mit\quad \omega=2\pi f,k=\frac{2\pi}{\lambda}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Wellenvektor und Magnetfeld einer ebenen Welle:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $k = \frac{2\pi}{\lambda}, \qquad \vec{B} = \frac{1}{c}\hat{k} \times \vec{E}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+           \textbf{Elektromagnetische Strahlung:} Der elektrische und der magnetische Feldvektor einer elektromagnetischen Welle stehen senkrecht aufeinander und auf der Ausbreitungsrichtung der Welle. Zwischen den Feldstärken gilt die Beziehung:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E=cB$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Zusammenhang Welle:}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $c=\lambda f$
+            \end{center}
+        \end{tcolorbox}
+    
+    Das Vektorprodukt $E\times B$ zeigt in die Ausbreitungsrichtung der Welle. (Siehe Abbildung)\\[3pt]
+    \includegraphics[width=1\textwidth]{elektromagnetische wellen.png}
+    \textbf{Elektromagnetisches Spektrum:} Sichtbares Licht, Radio, Röntgen, Gamma, Mikrowellen = alle EM-Wellen $\rightarrow$ unterscheiden sich nur in Wellenlänge und Frequenz.\\
+    Menschliches Auge: $\sim$ 400-700nm\\[3pt]
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Elektrische Dipolstrahlung:} Beschleunigte Ladungen $\rightarrow$ senden EM-Wellen aus Dipolantenne (oszillierende Ladungen):\\
+    -Intensität $\perp$ zur Antenne $\rightarrow$ maximal\\
+    -Intensität $\parallel$ zur Antenne (Längsachse) $\rightarrow$ = 0\\
+    -E-Feld weit weg, $\perp$ zur Antenne $\rightarrow$ parallel zur Antenne\\[3pt]
+    \textbf{Energiedichte in einer elektromagnetischen Welle:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $w_{em}=w_{el}+w_{mag}=\epsilon_0E^2=\frac{B^2}{\mu_0}=\frac{EB}{\mu_0c}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Intensität einer elektromagnetischen Welle:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I_{em}=\langle w_{em}\rangle c=\frac{E_{eff}B_{eff}}{\mu_0}=\frac{1}{2}\frac{E_0B_0}{\mu_0}=\langle|S|\rangle$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Poynting-Vektor:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $S=\frac{E\times B}{\mu_0}$
+        \end{center}
+    \end{tcolorbox}
+        \textbf{Impuls und Energie einer elektromagnetischen Welle:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $p=\frac{E_{em}}{c}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Strahlungsdruck und Intensität:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P_S=\frac{I_{em}}{c}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Strahlungsdruck und elektrisches oder magnetisches Feld:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $P_S=\frac{I_{em}}{c}=\frac{E_0B_0}{2\mu_0c}=\frac{E_{eff}B_{eff}}{\mu_0c}=\frac{E_0^2}{2\mu_0c^2}=\frac{B_0^2}{2\mu_0}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\section{Optik}
+\subsection{Eigenschaften des Lichts:}
+\begin{sectionbox}
+    \textbf{Definition der Lichtgeschwindigkeit:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $c=299'792'458m*s^{-1}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Definition der Brechzahl:}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $n=\frac{c}{c_n}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Lichtgeschwindigkeit im Vakuum:} c\\[3pt]
+    \textbf{Wellenlänge im Medium:}
+    \begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\lambda_n = \frac{c_n}{\nu} = \frac{\lambda_0}{n}$
+    \end{center}
+    \end{tcolorbox}
+    Die Frequenz $\nu$ bleibt beim Übergang in ein Medium konstant;
+    nur die Wellenlänge ändert sich.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Lichtgeschwindigkeit in einem durchsichtigen Medium:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $c_n=\frac{c}{n}$
+        \end{center}
+    \end{tcolorbox}
+    Darin ist $n$ die Brechzahl des Mediums.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Reflexion und Brechung:} Licht trifft Grenzfläche $\rightarrow$ Teil wird gebrochen, Teil reflektiert.\\
+    \textbf{Reflexionsgesetz:}\\[3pt]
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{reflexionsgesetz.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\theta_1'=\theta_1$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \textbf{Reflektierte Intensität, senkrechter Einfall:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I=(\frac{n_1-n_2}{n_1+n_2})^2I_0$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Snellius'sches Brechungsgesetz:}\\
+    \begin{minipage}{0.45\textwidth}
+        \includegraphics[width=\linewidth]{lichtbrechung.png}
+    \end{minipage}
+    \begin{minipage}[c]{0.5\textwidth}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $n_1\sin{\theta_1}=n_2\sin{\theta_2}$
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \textbf{Totalreflexion:} Wenn sich Licht in einem Medium mit der Brechzahl $n_1$ ausbreitet und auf die Grenzoberfläche zu einem zweiten Medium mit einer geringeren Brechzahl $n_2<n_1$ trifft, wird es total reflektiert, wenn der Einfallswinkel grösser als der kritische Winkel $\theta_k$ der Totalreflexion ist. Für diesen gilt:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin{\theta_k}=\frac{n_2}{n_1}$, mit $n_1>n_2$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Dispersion:} Die Lichtgeschwindigkeit in einem Medium und daher auch dessen Brechzahl hängen geringfügig von der Lichtwellenlänge ab. Aufgrund dieser Dispersion wird ein weisser Lichtstrahl durch ein Prisma in seine Farbkomponenten zerlegt. Die Dispersion in Wassertropfen ist verantwortlich für die Entstehung des Regenbogens.
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Polarisation:}\\[3pt]
+    -Linear: E-Feld schwingt in fester Richtung ($\perp$ zur Ausbreitung)\\
+    -Zirkular: E-Feld rotiert auf Kreis\\
+    -Erzeugung: Absorption, Streuung, Reflexion, Doppelbrechung\\[3pt]
+    \textbf{Malus'sches Gesetz (2 Polarisatoren, Winkel $\theta$):}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I_2=I_1\cos^2{\theta}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Für unpolarisiertes Licht nach erster Polarisationsfolie:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I=\frac{I_0}{2}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Brewster'sches Gesetz für Polarisationswinkel:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\tan\theta_P=\frac{n_2}{n_1}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Lichtspektren:}\\[3pt]
+    -Linienspektrum: Atome in dünnen Gasen $\rightarrow$ diskrete $\lambda$\\
+    -Kontinuierliches Spektrum: Hohe Dichte/Festkörper $\rightarrow$ alle $\lambda$; ab $\sim$600°C sichtbar (Rotglut)\\
+    -Sichtbares Licht: $\lambda\approx400-700$nm, $E\approx$1,8-3,1 eV
+\end{sectionbox}
+\subsection{Geometrische Optik}
+\begin{sectionbox}
+\textbf{Virtuelle und reelle Bilder und Gegenstände:}\\
+\resizebox{\columnwidth}{!}{
+    \begin{tabular}{|l|l|l|}
+    \hline
+     & \textbf{reell} & \textbf{virtuell} \\
+    \hline
+    \textbf{Bild} & echte Strahlen treffen sich & nur Verlängerungen treffen sich \\
+    \textbf{Wo} & vor Spiegel / Transmissionsseite & hinter Spiegel / Einfallsseite \\
+    \hline
+    \textbf{Gegenstand} & echte Strahlen gehen aus & nur Verlängerungen gehen aus \\
+    \textbf{Wo} & Einfallsseite von Spiegel/Linse & hinter Spiegel / Transmissionsseite \\
+    \hline
+\end{tabular}
+    }
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Sphärische Spiegel:}\\
+    \textbf{Brennweite:} Die Brennweite ist die Bildweite bei einem unendlich weit entfernten Gegenstand. Dann fällt das Licht parallel zur optischen Achse ein und wird auf den Brennpunkt fokussiert.\\
+    \textbf{Abbildungsgleichung für sphärische Spiegel:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{1}{g}+\frac{1}{b}=\frac{1}{f}$
+        \end{center}
+    \end{tcolorbox}
+    Darin ist $g$ die Gegenstandsweite, $b$ die Bildweite und $f$ die Brennweite, die dem halben Radius r des Spiegels entspricht:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $f=\frac{r}{2}$
+        \end{center}
+    \end{tcolorbox}
+\includegraphics[width=\linewidth]{abb 22.10 a.png}
+\includegraphics[width=\linewidth]{abb 29.10 b.png}
+\textbf{Vergrösserung:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $V=\frac{B}{G}=-\frac{b}{g}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Hauptstrahlen an sphärischen Spiegeln:}
+\begin{tcolorbox}[formulabox]
+    1. Der achsenparallele Strahl wird in den Brennpunkt reflektiert.\\
+    2. Der Brennpunktsstrahl verläuft durch den Brennpunkt und wird achsenparallel reflektiert.\\
+    3. Der Mittelpunktsstrahl verläuft durch den Krümmungsmittelpunkt des Spiegels, trifft diesen senkrecht zur Oberfläche und wird daher in sich selbst reflektiert.
+\end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+    \textbf{Vorzeichenkonvention für die Reflexion an einem Konkav- oder einem Konvexspiegel:}
+\begin{tcolorbox}[formulabox]
+    1. Gegenstandsweite $g>0$: Gegenstand auf der einfallenden Seite.\\
+    2. Bildweite $b>0$: Bild auf der reflektierten Seite.\\
+    3. Krümmungsradius $r>0$: Spiegel konkav (Brennpunkt auf der Einfalls-/Reflexionsseite).
+\end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+\textbf{Durch Brechung erzeugte Bilder:}\\
+\textbf{Brechung an einer einzelnen Oberfläche:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\frac{n_1}{g}+\frac{n_2}{b}=\frac{n_2-n_1}{r}$
+    \end{center}
+\end{tcolorbox}
+Darin ist $n_1$ die Brechzahl des Mediums auf der Einfallsseite der brechenden Oberfläche, und $n_2$ ist die Brechzahl des brechenden Mediums.
+\textbf{Vergrösserung:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $V=\frac{B}{G}=-\frac{n_1b}{n_2g}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Vorzeichenkonvention für die Brechung:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $g>0$: Gegenstand auf Einfallsseite\\
+        $b>0$: Bild auf Reflexionsseite\\
+        $r>0$: Krümmungsmittelpunkt auf Reflexionsseite
+    \end{center}
+\end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+\textbf{Dünne Linsen:}\\
+\textbf{Reziproke Brennweite dünner Linsen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\frac{1}{f}=(\frac{n}{n_{luft}}-1)(\frac{1}{r_1}-\frac{1}{r_2})$
+        \end{center}
+    \end{tcolorbox}
+    Eine positive Linse $(f>0)$ oder Sammellinse ist bspw. bikonvex. Eine negative Linse $(f<0)$ oder Zerstreuungslinse ist bspw. bikonkav.\\
+\textbf{Abbildungsgleichung für dünne Linsen:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\frac{1}{g}+\frac{1}{b}=\frac{1}{f}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Kombinierte dünne Linsen:}\\
+Zwei dünne Linsen mit Brechkräften $D_1$ und $D_2$ kombiniert:
+\begin{tcolorbox}[formulabox]
+\begin{center}
+    $D_\text{ges} = D_1 + D_2 \quad \text{(bei Kontakt)}$
+\end{center}
+\end{tcolorbox}
+Bei einem Abstand $d$ zwischen den Linsen gilt die Korrektur:
+\begin{tcolorbox}[formulabox]
+\begin{center}
+    $D_\text{ges} = D_1 + D_2 - d \, D_1 D_2$
+\end{center}
+\end{tcolorbox}
+\textbf{Erster und zweiter Brennpunkt:}\\
+-F' (erster): Achsenparallele Strahlen treten so aus, dass sie auf F' zulaufen oder von ihm ausgehen.\\
+-F (zweiter): Strahlen, die auf F zulaufen oder von ihm ausgehen, treten achsenparallel aus.\\[3pt]
+\textbf{Brechkraft:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $D=\frac{1}{f}$
+    \end{center}
+\end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+\textbf{Bildkonstruktion:}\\[3pt]
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Strahl} & \textbf{Sammellinse} & \textbf{Zerstreuungslinse} \\
+\hline
+Achsenparallelstrahl & durch $F'$ & weg von $F'$ \\
+Mittelpunktsstrahl   & unabgelenkt & unabgelenkt \\
+Brennpunktsstrahl    & durch $F$, dann parallel & Richtung $F$, dann parallel \\
+\hline
+\end{tabular}
+}\\[5pt]
+\textbf{Bildkonstruktion bei einer dünnen Sammellinse.}\\
+\begin{center}
+\includegraphics[width=0.9\textwidth]{bildkonstruktion bei einer dünnen sammellinse.png}\\
+reelles, umgekehrtes Bild $B$ hinter der Linse bei $g>f$.\\
+Mittelpunktsstrahl wird nicht abgelenkt ($\theta$ bleibt gleich).
+\end{center}
+\vspace{3pt}
+\textbf{Bildkonstruktion bei einer Zerstreuungslinse.}\\
+\begin{minipage}{0.55\textwidth}
+    \includegraphics[width=\linewidth]{bildkonstruktion bei einer zerstreuungslinse.png}
+\end{minipage}
+\begin{minipage}[c]{0.45\textwidth}
+    virtuelles, aufrechtes, verkleinertes Bild $B$ zwischen $F'$ und Linse.\\
+    Bei Zerstreuungslinsen liegt $F$ auf der Transmissionsseite, $F'$ auf der Einfallsseite.
+\end{minipage}\\[3pt]
+\textbf{Vorzeichenkonvention für die Abbildung durch Linsen:} Dieselbe wie die für die Brechung an einer sphärischen Oberfläche.
+\end{sectionbox}
+
+\begin{sectionbox}
+\textbf{Abbildungsfehler:}\\
+\textbf{\textbf{Sphärische Aberration:}}\\
+\begin{minipage}{0.45\textwidth}
+    \includegraphics[width=\linewidth]{sphärische aberration.png}
+\end{minipage}
+\begin{minipage}[c]{0.5\textwidth}
+    Nicht-achsennahe Strahlen werden nicht in einem Punkt fokussiert. $\rightarrow$ Behebung: achsenferne Strahlen ausblenden (aber weniger Helligkeit).
+\end{minipage}
+    \\
+    \textbf{Chromatische Aberration:} Nur bei Linsen - verschiedene Wellenlängen werden unterschiedlich gebrochen. $\rightarrow$ Behebung: Linsenkombination aus Materialien mit unterschiedlichen Brechzahlen.
+\end{sectionbox}
+
+\begin{sectionbox}
+\textbf{Auge:}\\
+\begin{minipage}{0.45\textwidth}
+    \includegraphics[width=\linewidth]{auge.png}
+\end{minipage}
+\begin{minipage}[c]{0.5\textwidth}
+    - Hornhaut-Linse-System fokussiert Licht auf Netzhaut ($f\approx2.5cm$ entspannt)\\
+    - Akkomodation: Ziliarmuskel krümmt Linse stärker $\rightarrow f$ sinkt $\rightarrow$ Nahsicht\\
+    - Nahpunkt: $\approx25cm$ (nimmt mit Alter zu)\\
+    - Je näher der Gegenstand, desto grösser das Bild auf der Netzhaut
+\end{minipage}
+\end{sectionbox}
+
+\subsection{Interferenz und Beugung}
+\begin{sectionbox}
+    \textbf{Kohärente Überlagerung (konstante Phasendifferenz):}\\
+    \textbf{Phasendifferenz aufgrund eines Gangunterschieds:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\delta=\frac{\Delta r}{\lambda}2\pi=\frac{\Delta r}{\lambda}360°$
+        \end{center}
+    \end{tcolorbox}
+    \begin{minipage}{0.5\textwidth}
+        \textbf{Konstruktiv ($m \in \mathbb{Z}$):}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\Delta r=m\lambda\quad $
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+    \begin{minipage}{0.5\textwidth}
+        \textbf{Destruktiv ($m \in \mathbb{Z}$):}
+        \begin{tcolorbox}[formulabox]
+            \begin{center}
+                $\Delta r = \left(m-\tfrac{1}{2}\right)\lambda\quad $
+            \end{center}
+        \end{tcolorbox}
+    \end{minipage}
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Phasensprung bei der Reflexion:} Trifft Licht auf ein optisch dichteres Medium, erfolgt ein Phasensprung von $\pi$.\\[3pt]
+
+    \textbf{Dünne Schichten} (z.B. Seifenblasen, Ölfilm):\\
+    Gangunterschied $\approx 2d$, ggf. zusätzliche Phasendifferenz durch Reflexion.
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\Delta = 2nd\cos\theta_t$
+        \end{center}
+    \end{tcolorbox}
+    $n$ = Brechzahl, $d$ = Dicke, $\theta_t$ = Brechungswinkel im Inneren.
+    \begin{center}
+    \begin{tabular}{lll}
+        \toprule
+         & \textbf{Konstruktiv} & \textbf{Destruktiv} \\
+        \midrule
+        \textbf{1 PS} (Seifenblase) & $\Delta = \left(m+\frac{1}{2}\right)\lambda$ & $\Delta = m\lambda$ \\[6pt]
+        \textbf{0/2 PS} (Antireflex) & $\Delta = m\lambda$ & $\Delta = \left(m+\frac{1}{2}\right)\lambda$ \\
+        \bottomrule
+    \end{tabular}
+    \end{center}
+\vspace{5pt}
+    \textbf{Doppelspalt} (Gangunterschied $\Delta = d\sin\theta$, Intensität $4I_0$ konstruktiv, Intensität $0$ destruktiv):
+\vspace{4pt}\\
+    \textbf{Maxima:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+             $d\sin\theta_m = \left(m-\tfrac{1}{2}\right)\lambda \quad (m=1,2,3,\ldots)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Minima:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $d\sin\theta_m = m\lambda \quad (m=0,1,2,\ldots)$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Position $m$-tes Maximum:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $y_m = \dfrac{m\lambda l}{d}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Beugungsgitter: \small (Viele äquidistante Spalten ($g$)$\rightarrow$Wellenlängenbestimmung.)}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $g\sin{\theta_m}=m\lambda,\quad m=0,1,2,...$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Auflösungsvermögen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $A=\frac{\lambda}{|\Delta\lambda|}=mN$ (N=Anzahl beleuchteter Spalte)
+        \end{center}
+    \end{tcolorbox}  
+    \textbf{Intensität in Abhängigkeit von der Phasendifferenz:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $I=4I_0\cos^2{(\frac{1}{2}\delta)}$
+        \end{center}
+    \end{tcolorbox} 
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Beugung:} Wellenfront wird durch Hindernis/Öffnung begrenzt $\rightarrow$ Interferenzmuster (Huygens: jeder Punkt der Wellenfront = neue Elementarwelle).\\
+    \begin{center}          
+        \includegraphics[width=0.6\textwidth]{huygens prinzip.png}
+    \end{center}
+\end{sectionbox}
+
+\begin{sectionbox}
+...\\
+    \resizebox{\columnwidth}{!}{
+    \begin{tabular}{|p{0.45\columnwidth}|p{0.45\columnwidth}|}
+    \hline
+    \textbf{Fraunhofer'sche Beugung} & \textbf{Fresnel'sche Beugung} \\
+    \hline
+    Grosser Abstand vom Objekt $\rightarrow$ Strahlen nahezu parallel auf Schirm. Auch mit Linse (Schirm in Brennebene). &
+    Geringer Abstand vom Objekt $\rightarrow$ Strahlen nicht parallel, Muster komplexer. \\
+    \hline
+    \end{tabular}
+    }
+    \vspace{5pt}
+    \begin{center}                     
+        \includegraphics[width=1\textwidth]{f vs f.png}
+    \end{center}
+    \vspace{3pt}
+    \textbf{Einzelspalt (Breite $a$):} Breites zentrales Beugungsmaximum, beiderseits schwächere Nebenmaxima.\\
+    - Erstes Minimum bei:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin{\theta_1}=\frac{\lambda}{a}$
+        \end{center}
+    \end{tcolorbox}
+    $\rightarrow$ je kleiner $a$, desto breiter das zentrale Maximum.\\[3pt]
+    - Alle Nullstellen:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $a\sin{\theta_m}=m\lambda,\quad m=1,2,3,...$
+        \end{center}
+    \end{tcolorbox}
+    \vspace{3pt}
+    Nebenmaxima haben wesentlich geringere Intensität als das zentrale Maximum\\[2pt]
+    \textbf{Beugung an kreisförmigen Öffnungen:}\\
+    Erstes Minimum bei: 
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\theta=1,22\frac{\lambda}{D}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Doppelspalt:} Das Interferenz- und Beugungsmuster beim Doppelspalt entspricht dem Interferenzmuster zwei einzelner enger Spalte, das aber mit dem Beugungsmuster beim Einzelspalt moduliert ist.
+\end{sectionbox}
+\begin{sectionbox}
+        \textbf{Auflösung zweier Quellen:} Beugungsmuster zweier naher Quellen können sich überlappen $\rightarrow$ Quellen nicht mehr trennbar.\\
+    \textbf{Rayleigh'sches Kriterium:} Gerade noch aufgelöst, wenn das zentrale Maximum der einen Quelle auf das erste Minimum der anderen fällt.
+    \begin{center}
+        \includegraphics[width=1\textwidth]{rayleigh's criterion.png}
+    \end{center}
+    (a) grosser Winkel $\theta\rightarrow$ Maxima klar getrennt $\rightarrow$ aufgelöst\\
+    (b) kleiner Winkel $\theta\rightarrow$ Maxima überlappen $\rightarrow$ nicht aufgelöst\\[3pt]
+\end{sectionbox}
+\begin{sectionbox}
+...\\
+    \textbf{Rayleigh'sches Kriterium bei kreisförmigen Öffnungen:} Bei einer kreisförmigen Öffnung mit dem Durchmesser $D$ ist die kritische Winkeldifferenz $\alpha_k$, bei der zwei Quellen noch getrennt wahrzunehmen sind, gegeben durch:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\alpha_k=1,22\frac{\lambda}{D}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\section{Sonstiges}
+\subsection{Konstantentabelle}
+\begin{sectionbox}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lll}
+\hline
+Konstante & Symbol & Wert \\
+\hline
+Lichtgeschwindigkeit   & $c$        & $2{,}998 \times 10^{8}$ m/s \\
+Elementarladung        & $e$        & $1{,}602 \times 10^{-19}$ C \\
+Elektrische Feldkonst. & $\varepsilon_0$ & $8{,}854 \times 10^{-12}$ C$^2$/(N\,m$^2$) \\
+Magn. Feldkonstante    & $\mu_0$    & $4\pi \times 10^{-7}$ T\,m/A \\
+Planck'sches Wirkungsq.& $h$        & $6{,}626 \times 10^{-34}$ J\,s \\
+Reduziertes Planck     & $\hbar$    & $1{,}055 \times 10^{-34}$ J\,s \\
+Elektronenmasse        & $m_e$      & $9{,}109 \times 10^{-31}$ kg \\
+Protonenmasse          & $m_p$      & $1{,}673 \times 10^{-27}$ kg \\
+Boltzmann-Konstante    & $k_B$      & $1{,}381 \times 10^{-23}$ J/K \\
+Avogadro-Konstante     & $N_A$      & $6{,}022 \times 10^{23}$ mol$^{-1}$ \\
+Bohr'sches Magneton    & $\mu_B$    & $9{,}274 \times 10^{-24}$ J/T \\
+Erdbeschleunigung      & $g$        & $9{,}81$ m/s$^2$ \\
+Elektronenvolt         & 1 eV       & $1{,}602 \times 10^{-19}$ J \\
+$hc$                   &            & $1240$ eV\,nm \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+\subsection{Mathematische Hilfsmittel}
+\textbf{Differentialoperatoren (kartesisch):}
+\begin{sectionbox}
+\begin{align*}
+    \nabla f        &= \frac{\partial f}{\partial x}\hat{x}
+                     + \frac{\partial f}{\partial y}\hat{y}
+                     + \frac{\partial f}{\partial z}\hat{z} \\[4pt]
+    \nabla \cdot \vec{A} &= \frac{\partial A_x}{\partial x}
+                           + \frac{\partial A_y}{\partial y}
+                           + \frac{\partial A_z}{\partial z} \\[4pt]
+    \nabla \times \vec{A} &= \begin{vmatrix} \hat{x} & \hat{y} & \hat{z} \\ 
+                           \partial_x & \partial_y & \partial_z \\ 
+                           A_x & A_y & A_z \end{vmatrix}\\[4pt]
+    \nabla^2 f      &= \frac{\partial^2 f}{\partial x^2}
+                     + \frac{\partial^2 f}{\partial y^2}
+                     + \frac{\partial^2 f}{\partial z^2}
+\end{align*}
+\end{sectionbox}
+\textbf{Differentialoperatoren (sphärisch):}
+\begin{sectionbox}
+    \begin{align*}
+    \nabla f &= \frac{\partial f}{\partial r}\hat{r} + \frac{1}{r}\frac{\partial f}{\partial \theta}\hat{\theta} + \frac{1}{r\sin\theta}\frac{\partial f}{\partial \varphi}\hat{\varphi}\\[4pt]
+    \nabla^2 f &= \frac{1}{r^2}\frac{\partial}{\partial r}\!\left(r^2 \frac{\partial f}{\partial r}\right)\\
+    &\quad+ \frac{1}{r^2\sin\theta}\frac{\partial}{\partial\theta}\!\left(\sin\theta\frac{\partial f}{\partial\theta}\right)\\
+    &\quad+ \frac{1}{r^2\sin^2\theta}\frac{\partial^2 f}{\partial\varphi^2}
+\end{align*}
+
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Koordinatentransformation:}
+\begin{align*}
+    \text{Kugel:}   &\quad x = r\sin\theta\cos\varphi,\;
+                           y = r\sin\theta\sin\varphi,\;
+                           z = r\cos\theta \\
+    \text{Zylinder:}&\quad x = r\cos\varphi,\;
+                           y = r\sin\varphi,\;
+                           z = z\\
+\end{align*}
+\end{sectionbox}
+\begin{sectionbox}
+    \textbf{Nützliche Näherungen ($|x| \ll 1$):}
+\begin{align*}
+    (1+x)^n   &\approx 1 + nx \\
+    \sin\theta &\approx \theta \\
+    \cos\theta &\approx 1 - \tfrac{\theta^2}{2} \\
+    e^x        &\approx 1 + x
+\end{align*}
+\end{sectionbox}
+\begin{sectionbox}
+\textbf{Nützliche Integrale:}
+    \begin{center}
+
+$\int r^n \, dr = \frac{r^{n+1}}{n+1} \quad (n \neq -1)$\\
+$\int \sin x \, dx = -\cos x + C$\\
+$\int \cos x \, dx = \sin x + C$\\
+$\int e^{ax} \, dx = \frac{e^{ax}}{a} + C$\\
+$\int r^{-1} \, dr = \ln r + C$
+
+    \end{center}
+\end{sectionbox}
+\subsection{Einheitentabelle:}
+\begin{sectionbox}
+
+\renewcommand{\arraystretch}{1.3}\resizebox{\columnwidth}{!}{
+\begin{tabular}{llll}
+\hline
+\textbf{Grösse} & \textbf{Symbol} & \textbf{SI-Einheit} & \textbf{Zusammensetzung} \\
+\hline
+\multicolumn{4}{l}{\textit{Elektrostatik}} \\
+\hline
+Elektrische Ladung       & $q$       & Coulomb (C)       & A\,s \\
+Elektrisches Feld        & $E$       & V/m               & N/C = kg\,m/(A\,s$^3$) \\
+Elektrisches Potenzial   & $\varphi$ & Volt (V)          & J/C = kg\,m$^2$/(A\,s$^3$) \\
+Spannung                 & $U$       & Volt (V)          & J/C \\
+Elektrischer Fluss       & $\Phi_\text{el}$ & V\,m        & N\,m$^2$/C \\
+Kapazität                & $C$       & Farad (F)         & C/V = A$^2$s$^4$/(kg\,m$^2$) \\
+Energiedichte (el.)      & $w_\text{el}$ & J/m$^3$       & kg/(m\,s$^2$) \\
+Flächenladungsdichte     & $\sigma$  & C/m$^2$           & A\,s/m$^2$ \\
+Linienladungsdichte      & $\lambda$ & C/m               & A\,s/m \\
+Raumladungsdichte        & $\rho$    & C/m$^3$           & A\,s/m$^3$ \\
+\hline
+\multicolumn{4}{l}{\textit{Gleichstrom}} \\
+\hline
+Elektrischer Strom       & $I$       & Ampere (A)        & (Basiseinheit) \\
+Stromdichte              & $j$       & A/m$^2$           & \\
+Elektrischer Widerstand  & $R$       & Ohm ($\Omega$)    & V/A = kg\,m$^2$/(A$^2$s$^3$) \\
+Spez. Widerstand         & $\rho$    & $\Omega$\,m       & kg\,m$^3$/(A$^2$s$^3$) \\
+Elektrische Leistung     & $P$       & Watt (W)          & J/s = kg\,m$^2$/s$^3$ \\
+Elektrische Energie      & $E_\text{el}$ & Joule (J)     & kg\,m$^2$/s$^2$ \\
+Zeitkonstante (RC)       & $\tau$    & Sekunde (s)       & $\Omega \cdot$F \\
+\hline
+\multicolumn{4}{l}{\textit{Magnetostatik \& Induktion}} \\
+\hline
+Magnetisches Feld        & $B$       & Tesla (T)         & kg/(A\,s$^2$) = V\,s/m$^2$ \\
+                         &           & (Gauß: 1\,G = $10^{-4}$\,T) & \\
+Magnetischer Fluss       & $\Phi_\text{mag}$ & Weber (Wb) & T\,m$^2$ = V\,s \\
+Induktivität             & $L$       & Henry (H)         & V\,s/A = kg\,m$^2$/(A$^2$s$^2$) \\
+Gegeninduktivität        & $L_{12}$  & Henry (H)         & V\,s/A \\
+Energiedichte (mag.)     & $w_\text{mag}$ & J/m$^3$      & kg/(m\,s$^2$) \\
+Zeitkonstante (RL)       & $\tau$    & Sekunde (s)       & H/$\Omega$ \\
+\hline
+\multicolumn{4}{l}{\textit{Wechselstrom}} \\
+\hline
+Kreisfrequenz            & $\omega$  & rad/s             & s$^{-1}$ \\
+Frequenz                 & $f$, $\nu$ & Hertz (Hz)       & s$^{-1}$ \\
+Impedanz                 & $Z$       & Ohm ($\Omega$)    & V/A \\
+Induktiver Blindwiderstand & $X_L$   & Ohm ($\Omega$)    & $\omega L$ \\
+Kapazitiver Blindwiderstand & $X_C$  & Ohm ($\Omega$)    & $1/(\omega C)$ \\
+Brechkraft (Linse)       & $D$       & Dioptrie (dpt)    & 1/m \\
+\hline
+\multicolumn{4}{l}{\textit{Elektromagnetische Wellen \& Optik}} \\
+\hline
+Intensität (EM-Welle)    & $I_\text{em}$ & W/m$^2$      & kg/s$^3$ \\
+Strahlungsdruck          & $P_S$     & Pa = N/m$^2$      & kg/(m\,s$^2$) \\
+Wellenlänge              & $\lambda$ & Meter (m)         & \\
+Brechzahl                & $n$       & dimensionslos     & \\
+\hline
+\multicolumn{4}{l}{\textit{Quantenmechanik}} \\
+\hline
+Energie                  & $E$       & Joule (J)         & kg\,m$^2$/s$^2$ \\
+                         &           & Elektronenvolt (eV): & 1\,eV = $1{,}602 \times 10^{-19}$\,J \\
+Impuls                   & $p$       & kg\,m/s           & \\
+Wellenfunktion           & $\Psi$    & m$^{-1/2}$        & (1D, damit $|\Psi|^2$ in m$^{-1}$) \\
+Wahrscheinlichkeitsdichte & $P$      & m$^{-1}$          & (1D) \\
+Plancksches Wirkungsquantum & $h$    & J\,s              & kg\,m$^2$/s \\
+\hline
+\multicolumn{4}{l}{\textit{Allgemeine mechanische Grössen (Referenz)}} \\
+\hline
+Masse                    & $m$       & Kilogramm (kg)    & (Basiseinheit) \\
+Länge                    & $l$, $r$  & Meter (m)         & (Basiseinheit) \\
+Zeit                     & $t$       & Sekunde (s)       & (Basiseinheit) \\
+Kraft                    & $F$       & Newton (N)        & kg\,m/s$^2$ \\
+Drehmoment               & $M$       & N\,m              & kg\,m$^2$/s$^2$ \\
+Druck                    & $p$       & Pascal (Pa)       & N/m$^2$ = kg/(m\,s$^2$) \\
+Temperatur               & $T$       & Kelvin (K)        & (Basiseinheit) \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+% ─────────────────────────────────────────────────────────────
+% SI-Präfixe – in bestehende Formelsammlung einfügen
+% ─────────────────────────────────────────────────────────────
+
+\subsection{SI-Präfixe}
+\begin{sectionbox}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{llrl}
+\hline
+\textbf{Präfix} & \textbf{Symbol} & \textbf{Dezimalwert} & \textbf{Potenz} \\
+\hline
+Piko  & p       & $0{,}000\,000\,000\,001$ & $10^{-12}$ \\
+Nano  & n       & $0{,}000\,000\,001$       & $10^{-9}$  \\
+Mikro & $\mu$   & $0{,}000\,001$            & $10^{-6}$  \\
+Milli & m       & $0{,}001$                 & $10^{-3}$  \\
+Zenti & c       & $0{,}01$                  & $10^{-2}$  \\
+Dezi  & d       & $0{,}1$                   & $10^{-1}$  \\
+–     & –       & $1$                       & $10^{0}$   \\
+Deka  & da      & $10$                      & $10^{1}$   \\
+Hekto & h       & $100$                     & $10^{2}$   \\
+Kilo  & k       & $1\,000$                  & $10^{3}$   \\
+Mega  & M       & $1\,000\,000$             & $10^{6}$   \\
+Giga  & G       & $1\,000\,000\,000$        & $10^{9}$   \\
+Tera  & T       & $1\,000\,000\,000\,000$   & $10^{12}$  \\
+Peta  & P       & $1\,000\,000\,000\,000\,000$ & $10^{15}$ \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+% ─────────────────────────────────────────────────────────────
+% Längenmaße – in bestehende Formelsammlung einfügen
+% ─────────────────────────────────────────────────────────────
+
+\subsection{Längenmasse umrechnen}
+\begin{sectionbox}
+\renewcommand{\arraystretch}{1.4}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{llllllll}
+\hline
+\textbf{Einheit} & \textbf{mm} & \textbf{cm} & \textbf{dm} & \textbf{m} & \textbf{dam} & \textbf{hm} & \textbf{km} \\
+\hline
+1\,mm  & $1$       & $10^{-1}$  & $10^{-2}$  & $10^{-3}$ & $10^{-4}$  & $10^{-5}$  & $10^{-6}$  \\
+1\,cm  & $10$      & $1$        & $10^{-1}$  & $10^{-2}$ & $10^{-3}$  & $10^{-4}$  & $10^{-5}$  \\
+1\,dm  & $100$     & $10$       & $1$        & $10^{-1}$ & $10^{-2}$  & $10^{-3}$  & $10^{-4}$  \\
+1\,m   & $10^{3}$  & $100$      & $10$       & $1$       & $10^{-1}$  & $10^{-2}$  & $10^{-3}$  \\
+1\,dam & $10^{4}$  & $10^{3}$   & $100$      & $10$      & $1$        & $10^{-1}$  & $10^{-2}$  \\
+1\,hm  & $10^{5}$  & $10^{4}$   & $10^{3}$   & $100$     & $10$       & $1$        & $10^{-1}$  \\
+1\,km  & $10^{6}$  & $10^{5}$   & $10^{4}$   & $10^{3}$  & $100$      & $10$       & $1$        \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+\subsection{Trigonometrische Identitäten}
+\begin{sectionbox}
+    \textbf{Grundbeziehungen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin^2\theta + \cos^2\theta = 1$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\tan\theta = \dfrac{\sin\theta}{\cos\theta}, \qquad
+             \cot\theta = \dfrac{\cos\theta}{\sin\theta}$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $1 + \tan^2\theta = \dfrac{1}{\cos^2\theta}, \qquad
+             1 + \cot^2\theta = \dfrac{1}{\sin^2\theta}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Additionstheoreme:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin(\alpha \pm \beta) = \sin\alpha\cos\beta \pm \cos\alpha\sin\beta$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\cos(\alpha \pm \beta) = \cos\alpha\cos\beta \mp \sin\alpha\sin\beta$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\tan(\alpha \pm \beta) = \dfrac{\tan\alpha \pm \tan\beta}{1 \mp \tan\alpha\tan\beta}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Doppelwinkel:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin(2\theta) = 2\sin\theta\cos\theta$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\cos(2\theta) = \cos^2\theta - \sin^2\theta = 1 - 2\sin^2\theta = 2\cos^2\theta - 1$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\tan(2\theta) = \dfrac{2\tan\theta}{1 - \tan^2\theta}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Quadratische Identitäten:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin^2\theta = \dfrac{1 - \cos(2\theta)}{2}, \qquad
+             \cos^2\theta = \dfrac{1 + \cos(2\theta)}{2}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Produkt- und Summenformeln:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin\alpha\cos\beta = \tfrac{1}{2}[\sin(\alpha+\beta)+\sin(\alpha-\beta)]$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\cos\alpha\cos\beta = \tfrac{1}{2}[\cos(\alpha-\beta)+\cos(\alpha+\beta)]$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin\alpha\sin\beta = \tfrac{1}{2}[\cos(\alpha-\beta)-\cos(\alpha+\beta)]$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Symmetrie und Verschiebung:}
+    \\[5pt]
+\renewcommand{\arraystretch}{1.3}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lll}
+\hline
+& $\sin$ & $\cos$ \\
+\hline
+$-\theta$              & $-\sin\theta$  & $\phantom{-}\cos\theta$  \\
+$\pi/2 - \theta$       & $\phantom{-}\cos\theta$   & $\phantom{-}\sin\theta$  \\
+$\pi - \theta$         & $\phantom{-}\sin\theta$   & $-\cos\theta$  \\
+$\theta + \pi$         & $-\sin\theta$  & $-\cos\theta$  \\
+$\theta + 2\pi$        & $\phantom{-}\sin\theta$   & $\phantom{-}\cos\theta$  \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Euler'sche Formel:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $e^{i\theta} = \cos\theta + i\sin\theta$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\sin\theta = \dfrac{e^{i\theta}-e^{-i\theta}}{2i}, \qquad
+             \cos\theta = \dfrac{e^{i\theta}+e^{-i\theta}}{2}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Wichtige Winkelwerte:}\\[4pt]
+\renewcommand{\arraystretch}{1.4}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lllll}
+\hline
+$\theta$ & $0$ & $\pi/6\ (30°)$ & $\pi/4\ (45°)$ & $\pi/3\ (60°)$ \\
+\hline
+$\sin\theta$ & $0$ & $\frac{1}{2}$ & $\frac{\sqrt{2}}{2}$ & $\frac{\sqrt{3}}{2}$ \\
+$\cos\theta$ & $1$ & $\frac{\sqrt{3}}{2}$ & $\frac{\sqrt{2}}{2}$ & $\frac{1}{2}$ \\
+$\tan\theta$ & $0$ & $\frac{1}{\sqrt{3}}$ & $1$ & $\sqrt{3}$ \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+\subsection{Schwerpunkt}
+\begin{sectionbox}
+    \textbf{Definition (kontinuierlich):}
+    \begin{tcolorbox}[greenbox]
+        \begin{center}
+            $\vec{r}_S = \dfrac{1}{M}\int \vec{r}\, dm, \qquad M = \int dm$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Komponenten:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $x_S = \dfrac{1}{M}\int x\,dm,\quad
+             y_S = \dfrac{1}{M}\int y\,dm,\quad
+             z_S = \dfrac{1}{M}\int z\,dm$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Diskrete Massenverteilung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\vec{r}_S = \dfrac{\sum_i m_i \vec{r}_i}{\sum_i m_i}$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Homogene Körper} ($dm = \rho\,dV$):
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $x_S = \dfrac{1}{V}\int x\,dV$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Homogene Fläche} ($dm = \sigma\,dA$):
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $x_S = \dfrac{1}{A}\int x\,dA$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Homogene Linie} ($dm = \lambda\,dl$):
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $x_S = \dfrac{1}{L}\int x\,dl$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Schwerpunkte wichtiger Geometrien:}\\[4pt]
+\renewcommand{\arraystretch}{1.5}
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{lll}
+\hline
+\textbf{Körper} & \textbf{Schwerpunkt} & \textbf{Bemerkung} \\
+\hline
+Stab (Länge $l$)            & $x_S = l/2$                          & ab einem Ende \\
+Dreieck                     & $y_S = h/3$                          & ab Basis \\
+Halbkreisfläche (Radius $r$)& $y_S = 4r/3\pi$             & ab Durchmesser \\
+Halbkreisbogen (Radius $r$) & $y_S = 2r/\pi$              & ab Durchmesser \\
+Kegelvolumen (Höhe $h$)     & $z_S = h/4$                          & ab Basis \\
+Halbkugel (Radius $r$)      & $z_S = 3r/8$                & ab Grundfläche \\
+Kreissektor (Winkel $2\alpha$, Radius $r$) & $x_S = 2r\sin\alpha/3\alpha$ & \\
+\hline
+\end{tabular}
+}
+\end{sectionbox}
+
+\begin{sectionbox}
+    \textbf{Zusammengesetzter Körper:}\\
+    Für einen Körper, der aus Teilkörpern mit Massen $M_i$ und Schwerpunkten $\vec{r}_{S,i}$ besteht:
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\vec{r}_S = \dfrac{\sum_i M_i\,\vec{r}_{S,i}}{\sum_i M_i}$
+        \end{center}
+    \end{tcolorbox}
+    Bei ausgeschnittenen Bereichen wird deren Masse \textit{negativ} eingesetzt.
+\end{sectionbox}
+\subsection{Physik 1 - wichtige Grundformeln}
+\begin{sectionbox}
+    \textbf{Kinematik:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $x(t)=x_0+v_0t+\frac{1}{2}at^2$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $v(t)=v_0+at$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $v^2=v_0^2+2a\Delta x$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Gleichförmige Kreisbewegung / Umlaufzeit:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $v=\frac{s}{t} \quad$ mit $s=2\pi r$\\[3pt]
+            $v=\frac{2\pi r}{T}\Rightarrow T=\frac{2\pi r}{v}$\\[4pt]
+        \end{center}
+    T = Umlaufzeit/Periodendauer, r = Bahnradius, v = Bahngeschwindigkeit
+    \end{tcolorbox}
+    \textbf{Newton'sche Gesetze:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\vec F=m\vec a=m\ddot{\vec x}$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\vec F_{12}=-\vec F_{21}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Arbeit und Energie:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $W=\int \vec F\cdot d\vec s$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{\text{pot}}=mgh$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $E_{\text{kin}}+E_{\text{pot}}=\text{const.}$
+        \end{center}
+    \end{tcolorbox}
+    \textbf{Drehbewegung:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\vec M=\vec r\times \vec F$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $M=I\alpha$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $L=I\omega$
+        \end{center}
+    \end{tcolorbox}
+\end{sectionbox}
+\begin{sectionbox}
+\textbf{Zentripetalkraft / Kreisbewegung:}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $F_Z=\frac{mv^2}{r}$
+    \end{center}
+\end{tcolorbox}
+\textbf{Schwingungen:}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\ddot{x}+\omega^2x=0$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $x(t)=A\cos(\omega t+\varphi)$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $T=\frac{2\pi}{\omega}$
+        \end{center}
+    \end{tcolorbox}
+\textbf{Federkraft}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $F=-kx$
+        \end{center}
+    \end{tcolorbox}
+    \begin{tcolorbox}[formulabox]
+        \begin{center}
+            $\omega=\sqrt{\frac{k}{m}}$
+        \end{center}
+    \end{tcolorbox}
+\textbf{Impuls und Stösse}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\vec p=m\vec v$
+    \end{center}
+\end{tcolorbox}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\vec F=\dot{\vec p}=\frac{d\vec p}{dt}$
+    \end{center}
+\end{tcolorbox}
+\begin{tcolorbox}[formulabox]
+    \begin{center}
+        $\sum \vec p=\text{const.}$
+    \end{center}
+\end{tcolorbox}
+\end{sectionbox}
+% ======================================================================
+% End
+% ======================================================================
+\end{document}
